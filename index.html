@@ -253,7 +253,11 @@
 
   <!-- 3. SECTION 1: ABOUT THE EVENT & MEMORIAL TRIBUTE (White #FFFFFF Band) -->
   <section id="about" class="bg-gs-white border-b border-gs-border py-12 sm:py-16">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      <img src="images/Ramanujan-watermark.png" alt=""
+           class="h-full w-[130%] max-w-none object-cover object-left opacity-[0.07] grayscale" />
+    </div>
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
       
       <!-- Google Sites Section Header -->
       <div class="mb-8">
@@ -265,7 +269,7 @@
       </div>
 
       <!-- Two-Column Google Sites Layout (4 Cols Left / 8 Cols Right) -->
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
         
         <!-- Left Column (4 Cols): Bordered Memorial Card for Dr. P. P. Divakaran -->
         <div class="md:col-span-4 bg-[#FFFFFF] border border-gs-border rounded-lg p-5 shadow-gs-card text-center">
@@ -275,20 +279,18 @@
                  onerror="this.onerror=null;this.src='https://placehold.co/300x400/FFFFFF/162B4D?text=Dr.+P.+P.+Divakaran';"
                  class="w-full h-full object-cover object-center" />
           </div>
-          <p class="text-[11px] italic text-gs-muted mt-2">
-            Dr. P. P. Divakaran — Theoretical Physicist &amp; Historian of Indian Mathematics
-          </p>
-
-          <h3 class="font-heading font-bold text-base text-gs-navy mt-3">
-            In Memoriam: Dr. P. P. Divakaran
-          </h3>
-          <p class="text-xs text-gs-muted leading-relaxed mt-2">
-            Honoring the enduring scholarly legacy of <strong>Dr. P. P. Divakaran</strong>, renowned theoretical physicist and historian of Indian mathematics whose seminal works—including <em>The Mathematics of India: Concepts, Methods, Connections</em>—illuminated the analytical foundations of classical and Kerala mathematical traditions.
-          </p>
+          <div class="w-52 sm:w-60 mx-auto text-left">
+            <h3 class="font-heading font-bold text-base text-gs-navy mt-3">
+              In Memoriam: Dr. P. P. Divakaran
+            </h3>
+            <p class="text-xs text-gs-muted leading-relaxed mt-2">
+              Honoring the enduring scholarly legacy of <strong>Dr. P. P. Divakaran</strong>, renowned theoretical physicist and historian of Indian mathematics whose seminal works—including <em>The Mathematics of India: Concepts, Methods, Connections</em>—illuminated the analytical foundations of classical and Kerala mathematical traditions.
+            </p>
+          </div>
         </div>
 
         <!-- Right Column (8 Cols): Event Overview + Chief Guest Callout Box -->
-        <div class="md:col-span-8 space-y-6">
+        <div class="md:col-span-8 flex flex-col">
           <div class="space-y-2 text-gs-text text-[15px] sm:text-base leading-relaxed">
             <p>
               As part of the annual <strong>National Mathematical Day Celebrations</strong>, the <strong>Kerala School of Mathematics (KSoM)</strong> cordially invites faculty members, research scholars, students, and mathematics enthusiasts to a special one-day academic symposium on <strong>January 12, 2027</strong>.
@@ -299,25 +301,17 @@
           </div>
 
           <!-- Google Sites Style Callout Box for Chief Guest -->
-          <div class="bg-gs-gray border border-gs-border border-l-4 border-l-gs-navy rounded-lg p-5 sm:p-6 shadow-gs-card">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div>
-                <span class="inline-block px-2.5 py-0.5 rounded bg-gs-navy text-white text-[11px] font-bold uppercase tracking-wider mb-2">
-                  Chief Guest
-                </span>
-                <h3 class="font-heading font-bold text-xl sm:text-2xl text-gs-navy">
-                  Dr. Varun Santosh
-                </h3>
-                <p class="text-sm sm:text-base font-medium text-gs-muted mt-0.5">
-                  Planning Board Member, Govt. of Kerala
-                </p>
-              </div>
-              <div class="shrink-0">
-                <button onclick="openPersonModal('varun')" class="no-print inline-flex items-center gap-1.5 text-sm font-medium text-gs-blue hover:text-gs-blueHover hover:underline">
-                  <span>View Profile</span>
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                </button>
-              </div>
+          <div class="mt-6 md:mt-auto bg-gs-gray border border-gs-border border-l-4 border-l-gs-navy rounded-lg p-5 sm:p-6 shadow-gs-card">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-navy text-white text-[11px] font-bold uppercase tracking-wider mb-2">
+                Chief Guest
+              </span>
+              <h3 class="font-heading font-bold text-xl sm:text-2xl text-gs-navy">
+                Dr. Varun Santosh
+              </h3>
+              <p class="text-sm sm:text-base font-medium text-gs-muted mt-0.5">
+                Planning Board Member, Govt. of Kerala
+              </p>
             </div>
           </div>
 
@@ -363,16 +357,24 @@
               </p>
             </div>
 
-            <!-- Interactive Toggle for Scholarly Context -->
+            <!-- Speaker Note Toggle -->
             <div class="no-print mt-5">
               <button id="contextToggleBtn" onclick="toggleLectureContext()"
                       class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-gs-border bg-gs-gray hover:bg-gray-200/70 text-gs-blue font-medium text-sm transition-colors">
                 <svg id="contextChevron" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                 </svg>
-                <span>Session Details &amp; Topic Context</span>
+                <span>Speaker Note</span>
               </button>
             </div>
+            <a href="PPD_abstract.pdf" target="_blank" rel="noopener noreferrer"
+               class="no-print mt-3 inline-flex items-center gap-2 text-sm font-medium text-gs-blue hover:text-gs-blueHover hover:underline">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 3h7l5 5v13H7a2 2 0 01-2-2V5a2 2 0 012-2z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3v6h6M9 14h6m-6 3h6" />
+              </svg>
+              <span>Read the lecture abstract (PDF)</span>
+            </a>
           </div>
 
           <!-- Right Circular Portrait of Prof. N. K. Sundareswaran -->
@@ -390,15 +392,9 @@
 
         </div>
 
-        <!-- Expandable Scholarly Context Panel -->
+        <!-- Speaker Note Panel -->
         <div id="lectureContextPanel" class="hidden mt-6 pt-5 border-t border-gs-border text-sm sm:text-[15px] text-gs-text leading-relaxed">
-          <div class="bg-gs-goldLight/60 border border-gs-gold/40 rounded-md p-4 space-y-2">
-            <h4 class="font-heading font-bold text-gs-navy text-base">
-              Scholarly Context: Bhāskara I’s <em>Āryabhaṭīyabhāṣya</em> &amp; the Kerala Tradition
-            </h4>
-            <p>
-              Composed in 629 CE by Bhāskara I, the <em>Āryabhaṭīyabhāṣya</em> is the earliest surviving prose commentary on Āryabhaṭa’s <em>Āryabhaṭīya</em> (499 CE) and a foundational text in the mathematical heritage of Kerala. It provides worked examples, methodological justifications, and conceptual clarity for algorithmic rules in arithmetic, algebra (<em>kuṭṭaka</em>), geometry, and trigonometry.
-            </p>
+          <div class="bg-gs-goldLight/60 border border-gs-gold/40 rounded-md p-4">
             <p class="text-gs-muted text-xs sm:text-sm">
               <strong>Speaker Note:</strong> Prof. N. K. Sundareswaran (Department of Sanskrit, University of Calicut) has extensively researched classical Sanskrit scientific literature and Kerala’s mathematical commentarial lineage.
             </p>
