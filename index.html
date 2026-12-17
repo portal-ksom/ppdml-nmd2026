@@ -125,6 +125,362 @@
         print-color-adjust: exact;
       }
     }
+
+    /* Refined academic-event visual system */
+    :root {
+      --ink: #10243e;
+      --navy: #17365d;
+      --teal: #167d88;
+      --teal-dark: #0e5f68;
+      --gold: #c89b3c;
+      --cream: #f7f4ec;
+      --paper: #ffffff;
+      --mist: #eef4f6;
+      --line: #dbe4e8;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f7f9fb;
+    }
+
+    #topNavbar {
+      height: 72px;
+      border-bottom: 1px solid rgba(23, 54, 93, 0.10);
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 1px 0 rgba(16, 36, 62, 0.04);
+    }
+
+    #topNavbar .max-w-6xl {
+      max-width: 1180px;
+    }
+
+    .gs-nav-link {
+      height: 72px;
+      padding: 0 12px;
+      color: #526172;
+      font-size: 13px;
+      letter-spacing: 0.01em;
+    }
+
+    .gs-nav-link.active::after,
+    .gs-nav-link:hover::after {
+      left: 12px;
+      right: 12px;
+      height: 3px;
+      border-radius: 999px;
+      background: var(--teal);
+    }
+
+    .gs-nav-link.active {
+      color: var(--ink);
+    }
+
+    #home {
+      min-height: 440px;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(39, 170, 175, 0.22), transparent 22rem),
+        radial-gradient(circle at 12% 82%, rgba(200, 155, 60, 0.16), transparent 18rem),
+        linear-gradient(135deg, #0b1f38 0%, #153756 58%, #155d65 100%);
+    }
+
+    #home::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.12;
+      background-image:
+        linear-gradient(rgba(255,255,255,.35) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.35) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to right, transparent 0%, black 46%, black 100%);
+    }
+
+    #home > div:first-of-type img {
+      opacity: 0.13;
+      filter: grayscale(100%) contrast(1.08);
+      mix-blend-mode: luminosity;
+    }
+
+    #home > div:first-of-type > div {
+      background: linear-gradient(90deg, rgba(8, 27, 48, 0.94), rgba(11, 48, 70, 0.76));
+    }
+
+    #home > div.relative {
+      max-width: 1080px;
+      min-height: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #home h1 {
+      max-width: 760px;
+      font-size: clamp(2.25rem, 5vw, 4.25rem);
+      line-height: 1.12;
+      text-wrap: balance;
+      text-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+    }
+
+    #home .max-w-5xl > p:first-child {
+      color: #f1d58b;
+    }
+
+    #home .w-24.h-1 {
+      width: 72px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #dcb55e, transparent);
+    }
+
+    #home a[href*="forms.gle"] {
+      min-width: 240px;
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 999px;
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: 0 14px 34px rgba(4, 20, 37, 0.24);
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    #home a[href*="forms.gle"]:hover {
+      transform: translateY(-2px);
+      background: #f5fbfc;
+      box-shadow: 0 18px 38px rgba(4, 20, 37, 0.32);
+    }
+
+    section[id]:not(#home) {
+      padding-top: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(23, 54, 93, 0.08);
+    }
+
+    section[id]:not(#home) > div.max-w-5xl {
+      max-width: 1120px;
+    }
+
+    section[id]:not(#home) [class*="tracking-widest"] {
+      color: var(--teal-dark);
+      letter-spacing: 0.16em;
+    }
+
+    section[id]:not(#home) h2 {
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    section[id]:not(#home) h2 + .w-16 {
+      width: 52px;
+      height: 3px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--gold), var(--teal));
+    }
+
+    #about {
+      background:
+        linear-gradient(rgba(255,255,255,.96), rgba(255,255,255,.96)),
+        var(--mist);
+    }
+
+    #about > div:first-of-type img {
+      object-position: left 58%;
+      opacity: 0.055;
+      filter: grayscale(100%);
+    }
+
+    #about .md\:col-span-4 {
+      border: 0;
+      border-radius: 18px;
+      background: #ffffff;
+      box-shadow: 0 18px 45px rgba(23, 54, 93, 0.10);
+      overflow: hidden;
+    }
+
+    #about .md\:col-span-4 > div:first-child {
+      width: 100%;
+      max-width: 280px;
+      border-radius: 12px;
+      box-shadow: 0 10px 28px rgba(16, 36, 62, 0.12);
+    }
+
+    #about .md\:col-span-4 > div:last-child {
+      width: 100%;
+      max-width: 280px;
+    }
+
+    #about .md\:col-span-8 {
+      padding: 8px 0 8px 8px;
+    }
+
+    #about .md\:col-span-8 p {
+      color: #415269;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    #about .mt-8.bg-gs-gray {
+      border: 1px solid rgba(22, 125, 136, 0.16);
+      border-left: 5px solid var(--teal);
+      border-radius: 14px;
+      background: linear-gradient(135deg, #edf7f7, #f8fbfb);
+      box-shadow: 0 12px 32px rgba(23, 54, 93, 0.07);
+    }
+
+    #memorial-spotlight {
+      scroll-margin-top: 5rem;
+    }
+
+    #memorial-spotlight .bg-gs-white {
+      border: 1px solid rgba(23, 54, 93, 0.10);
+      border-left: 6px solid var(--teal);
+      border-radius: 18px;
+      box-shadow: 0 22px 55px rgba(23, 54, 93, 0.10);
+    }
+
+    #memorial-spotlight [class*="bg-gs-plum"] {
+      background: linear-gradient(135deg, #17365d, #167d88);
+      border-radius: 999px;
+    }
+
+    #schedule {
+      background: #ffffff;
+    }
+
+    #scheduleList {
+      position: relative;
+      gap: 14px;
+    }
+
+    .schedule-item {
+      border: 1px solid rgba(23, 54, 93, 0.10);
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(23, 54, 93, 0.06);
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .schedule-item:hover {
+      transform: translateY(-3px);
+      border-color: rgba(22, 125, 136, 0.38);
+      box-shadow: 0 18px 38px rgba(23, 54, 93, 0.11);
+    }
+
+    .schedule-item[data-category="memorial"] {
+      background: linear-gradient(135deg, #f8f3e5, #fffdf7);
+      border-left: 5px solid var(--gold);
+    }
+
+    #schedule [role="group"] {
+      border: 0;
+      border-radius: 999px;
+      background: #edf3f5;
+      padding: 4px;
+    }
+
+    #schedule [role="group"] button {
+      border-radius: 999px;
+    }
+
+    #speakers {
+      background:
+        linear-gradient(rgba(241,246,247,.97), rgba(241,246,247,.97)),
+        radial-gradient(circle at 20% 20%, #bededc, transparent 20rem);
+    }
+
+    #speakers .grid button {
+      min-height: 0;
+      border: 1px solid rgba(23, 54, 93, 0.10);
+      border-radius: 16px;
+      background: #ffffff;
+      box-shadow: 0 12px 34px rgba(23, 54, 93, 0.07);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+      justify-content: flex-start;
+    }
+
+    #speakers .grid button:hover {
+      transform: translateY(-5px);
+      border-color: rgba(22, 125, 136, 0.42);
+      box-shadow: 0 20px 44px rgba(23, 54, 93, 0.13);
+    }
+
+    #speakers .grid button > div:first-child > div:first-child {
+      border: 3px solid #ffffff;
+      outline: 1px solid rgba(23, 54, 93, 0.12);
+      box-shadow: 0 8px 20px rgba(23, 54, 93, 0.12);
+    }
+
+    #speakers [class*="bg-gs-navy"] {
+      background: linear-gradient(135deg, #17365d, #167d88);
+    }
+
+    #registration {
+      background: linear-gradient(135deg, #ffffff 0%, #f5f9f9 100%);
+    }
+
+    #registration .grid > div,
+    #venue {
+      border: 1px solid rgba(23, 54, 93, 0.10);
+      border-radius: 18px;
+      background: #ffffff;
+      box-shadow: 0 16px 42px rgba(23, 54, 93, 0.08);
+    }
+
+    #registration .grid > div:first-child {
+      background:
+        radial-gradient(circle at 100% 0%, rgba(22, 125, 136, 0.10), transparent 16rem),
+        #ffffff;
+    }
+
+    #venue > div:first-child > div:first-child {
+      border: 0;
+      border-radius: 14px;
+      box-shadow: 0 12px 28px rgba(23, 54, 93, 0.12);
+    }
+
+    #registration a[href*="ksom.res"],
+    #registration a[href*="forms.gle"],
+    #home a[href*="forms.gle"] {
+      text-decoration: none;
+    }
+
+    #personModal > div {
+      border: 0;
+      border-radius: 18px;
+    }
+
+    #personModal [class*="bg-gs-navy"] {
+      background: linear-gradient(135deg, #17365d, #167d88);
+    }
+
+    @media (max-width: 767px) {
+      #topNavbar {
+        height: 64px;
+      }
+
+      .gs-nav-link {
+        height: 64px;
+      }
+
+      #home,
+      #home > div.relative {
+        min-height: 0;
+      }
+
+      section[id]:not(#home) {
+        padding-top: 38px;
+        padding-bottom: 38px;
+      }
+
+      #about .md\:col-span-8 {
+        padding: 0;
+      }
+
+      #speakers .grid button {
+        min-height: 0;
+      }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-gs-blue/15 selection:text-gs-navy">
@@ -224,7 +580,7 @@
 
       <!-- Event Series Subtitle -->
       <p class="font-serif italic text-lg sm:text-xl md:text-2xl text-white/90 mt-3">
-        (part of National Mathematical Day Celebrations)
+        (part of National Mathematics Day Celebrations)
       </p>
 
       <!-- Prominent Date Pill / Badge -->
@@ -254,7 +610,7 @@
   <!-- 3. SECTION 1: ABOUT THE EVENT & MEMORIAL TRIBUTE (White #FFFFFF Band) -->
   <section id="about" class="bg-gs-white border-b border-gs-border py-12 sm:py-16">
     <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-      <img src="images/Ramanujan-watermark.png" alt=""
+      <img src="images/Srinivasa-Ramanujan.webp" alt=""
            class="h-full w-[130%] max-w-none object-cover object-left opacity-[0.07] grayscale" />
     </div>
     <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
@@ -263,13 +619,13 @@
       <div class="mb-8">
         <span class="text-xs font-bold uppercase tracking-widest text-gs-blue">About the Event</span>
         <h2 class="font-heading font-bold text-2xl sm:text-3xl text-gs-navy mt-1">
-          National Mathematical Day &amp; Memorial Tribute
+          National Mathematics Day &amp; Memorial Tribute
         </h2>
         <div class="w-16 h-0.5 bg-gs-gold mt-3"></div>
       </div>
 
       <!-- Two-Column Google Sites Layout (4 Cols Left / 8 Cols Right) -->
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
         
         <!-- Left Column (4 Cols): Bordered Memorial Card for Dr. P. P. Divakaran -->
         <div class="md:col-span-4 bg-[#FFFFFF] border border-gs-border rounded-lg p-5 shadow-gs-card text-center">
@@ -289,123 +645,109 @@
           </div>
         </div>
 
-        <!-- Right Column (8 Cols): Event Overview + Chief Guest Callout Box -->
-        <div class="md:col-span-8 flex flex-col">
+        <!-- Right Column (8 Cols): Event Overview -->
+        <div class="md:col-span-8">
           <div class="space-y-2 text-gs-text text-[15px] sm:text-base leading-relaxed">
             <p>
-              As part of the annual <strong>National Mathematical Day Celebrations</strong>, the <strong>Kerala School of Mathematics (KSoM)</strong> cordially invites faculty members, research scholars, students, and mathematics enthusiasts to a special one-day academic symposium on <strong>January 12, 2027</strong>.
-            </p>
-            <p>
-              The program brings together distinguished mathematicians and historians of science to explore foundational ideas in number theory, mathematical analysis, classical Sanskrit commentaries on Āryabhaṭa, and the rich intellectual heritage of the Kerala School of Mathematics from the 14<sup>th</sup> to the 19<sup>th</sup> century.
+              As part of the annual <strong>National Mathematics Day Celebrations</strong>, the <strong>Kerala School of Mathematics (KSoM)</strong> cordially invites faculty members, research scholars, students, and mathematics enthusiasts to a special one-day academic symposium on <strong>January 12, 2027</strong>.
             </p>
           </div>
 
-          <!-- Google Sites Style Callout Box for Chief Guest -->
-          <div class="mt-6 md:mt-auto bg-gs-gray border border-gs-border border-l-4 border-l-gs-navy rounded-lg p-5 sm:p-6 shadow-gs-card">
-            <div>
-              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-navy text-white text-[11px] font-bold uppercase tracking-wider mb-2">
-                Chief Guest
-              </span>
-              <h3 class="font-heading font-bold text-xl sm:text-2xl text-gs-navy">
-                Dr. Varun Santosh
-              </h3>
-              <p class="text-sm sm:text-base font-medium text-gs-muted mt-0.5">
-                Planning Board Member, Govt. of Kerala
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- 4. SECTION 2: MEMORIAL LECTURE SPOTLIGHT (Light Gray #F8F9FA Band) -->
-  <section id="memorial-spotlight" class="bg-gs-gray border-b border-gs-border py-12 sm:py-16">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6">
-      
-      <div class="mb-6">
-        <span class="text-xs font-bold uppercase tracking-widest text-gs-gold">Featured Afternoon Keynote</span>
-        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-gs-navy mt-1">
-          Dr. P. P. Divakaran Memorial Lecture
-        </h2>
-      </div>
-
-      <!-- Featured Horizontal Academic Card with Left Gold/Navy Accent Border -->
-      <div class="bg-gs-white border border-gs-border border-l-[6px] border-l-gs-gold rounded-lg p-6 sm:p-8 shadow-gs-card">
-        <div class="flex flex-col md:flex-row items-center md:items-start justify-between gap-6">
-          
-          <!-- Left / Main Details -->
-          <div class="flex-1 text-center md:text-left">
-            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gs-plum text-white text-xs font-bold tracking-wide uppercase">
-              <span>DR. P. P. DIVAKARAN MEMORIAL LECTURE</span>
-              <span>•</span>
-              <span>3:30 PM – 4:30 PM</span>
-            </span>
-
-            <h3 class="font-serif italic font-bold text-2xl sm:text-3xl text-gs-navy mt-4 leading-snug">
-              The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity
-            </h3>
-
-            <div class="mt-4">
-              <p class="font-sans font-bold text-lg sm:text-xl text-gs-text">
-                Prof. N. K. Sundareswaran
-              </p>
-              <p class="font-serif italic text-base text-gs-muted">
-                University of Calicut
-              </p>
+          <div id="memorial-spotlight" class="mt-7 scroll-mt-20">
+            <div class="mb-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-gs-gold">Featured Afternoon Keynote</span>
+              <h2 class="font-heading font-bold text-xl sm:text-2xl text-gs-navy mt-1">
+                Dr. P. P. Divakaran Memorial Lecture
+              </h2>
             </div>
 
-            <!-- Speaker Note Toggle -->
-            <div class="no-print mt-5">
-              <button id="contextToggleBtn" onclick="toggleLectureContext()"
-                      class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-gs-border bg-gs-gray hover:bg-gray-200/70 text-gs-blue font-medium text-sm transition-colors">
-                <svg id="contextChevron" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                </svg>
-                <span>Speaker Note</span>
-              </button>
-            </div>
-            <a href="PPD_abstract.pdf" target="_blank" rel="noopener noreferrer"
-               class="no-print mt-3 inline-flex items-center gap-2 text-sm font-medium text-gs-blue hover:text-gs-blueHover hover:underline">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 3h7l5 5v13H7a2 2 0 01-2-2V5a2 2 0 012-2z" />
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3v6h6M9 14h6m-6 3h6" />
-              </svg>
-              <span>Read the lecture abstract (PDF)</span>
-            </a>
-          </div>
+            <div class="bg-gs-white border border-gs-border border-l-[6px] border-l-gs-gold rounded-lg p-4 sm:p-5 shadow-gs-card">
+              <div class="flex flex-col lg:flex-row items-start justify-between gap-5">
+                <div class="flex-1 text-center lg:text-left">
+                  <span class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-3 py-1 rounded-full bg-gs-plum text-white text-xs font-bold tracking-wide uppercase">
+                    <span>DR. P. P. DIVAKARAN MEMORIAL LECTURE</span>
+                    <span>•</span>
+                    <span>3:30 PM – 4:30 PM</span>
+                  </span>
 
-          <!-- Right Circular Portrait of Prof. N. K. Sundareswaran -->
-          <div class="shrink-0 flex flex-col items-center">
-            <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-[#E5C97B] via-gs-gold to-[#9A7414] shadow-md">
-              <div class="w-full h-full rounded-full overflow-hidden border-2 border-white bg-[#D8C7A8]">
-                <img src="images/Sundareswaran-1.jpg"
-                     alt="Prof. N. K. Sundareswaran"
-                     class="w-full h-full object-cover object-center"
-                     loading="lazy" />
+                  <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-navy mt-3 leading-snug">
+                    The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity
+                  </h3>
+
+                  <div class="mt-3">
+                    <p class="font-sans font-bold text-base sm:text-lg text-gs-text">
+                      Prof. N. K. Sundareswaran
+                    </p>
+                    <p class="font-serif italic text-sm sm:text-base text-gs-muted">
+                      University of Calicut
+                    </p>
+                  </div>
+
+                  <div class="no-print mt-4">
+                    <button id="contextToggleBtn" onclick="toggleLectureContext()"
+                            class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-gs-border bg-gs-gray hover:bg-gray-200/70 text-gs-blue font-medium text-sm transition-colors">
+                      <svg id="contextChevron" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                      </svg>
+                      <span>Speaker Note</span>
+                    </button>
+                  </div>
+                  <a href="PPD_abstract.pdf" target="_blank" rel="noopener noreferrer"
+                     class="no-print mt-3 inline-flex items-center gap-2 text-sm font-medium text-gs-blue hover:text-gs-blueHover hover:underline">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 3h7l5 5v13H7a2 2 0 01-2-2V5a2 2 0 012-2z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3v6h6M9 14h6m-6 3h6" />
+                    </svg>
+                    <span>Read the lecture abstract (PDF)</span>
+                  </a>
+                </div>
+
+                <div class="shrink-0 flex flex-col items-center self-center">
+                  <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1 bg-gradient-to-br from-[#E5C97B] via-gs-gold to-[#9A7414] shadow-md">
+                    <div class="w-full h-full rounded-full overflow-hidden border-2 border-white bg-[#D8C7A8]">
+                      <img src="images/Sundareswaran-1.jpg"
+                           alt="Prof. N. K. Sundareswaran"
+                           class="w-full h-full object-cover object-center"
+                           loading="lazy" />
+                    </div>
+                  </div>
+                  <span class="mt-2 text-xs font-medium text-gs-muted">Keynote Speaker</span>
+                </div>
+              </div>
+
+              <div id="lectureContextPanel" class="hidden mt-5 pt-4 border-t border-gs-border text-sm sm:text-[15px] text-gs-text leading-relaxed">
+                <div class="bg-gs-goldLight/60 border border-gs-gold/40 rounded-md p-4">
+                  <p class="text-gs-muted text-xs sm:text-sm">
+                    <strong>Speaker Note:</strong> Prof. N. K. Sundareswaran (Department of Sanskrit, University of Calicut) has extensively researched classical Sanskrit scientific literature and Kerala’s mathematical commentarial lineage.
+                  </p>
+                </div>
               </div>
             </div>
-            <span class="mt-2 text-xs font-medium text-gs-muted">Keynote Speaker</span>
           </div>
-
         </div>
+      </div>
 
-        <!-- Speaker Note Panel -->
-        <div id="lectureContextPanel" class="hidden mt-6 pt-5 border-t border-gs-border text-sm sm:text-[15px] text-gs-text leading-relaxed">
-          <div class="bg-gs-goldLight/60 border border-gs-gold/40 rounded-md p-4">
-            <p class="text-gs-muted text-xs sm:text-sm">
-              <strong>Speaker Note:</strong> Prof. N. K. Sundareswaran (Department of Sanskrit, University of Calicut) has extensively researched classical Sanskrit scientific literature and Kerala’s mathematical commentarial lineage.
-            </p>
+      <!-- Chief Guest: separate full-width item below the main overview -->
+      <div class="mt-8 bg-gs-gray border border-gs-border border-l-4 border-l-gs-navy rounded-lg px-5 py-4 sm:px-6 sm:py-5 shadow-gs-card">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-gs-navy text-white text-[11px] font-bold uppercase tracking-wider">
+              Chief Guest
+            </span>
+            <h3 class="font-heading font-bold text-xl sm:text-2xl text-gs-navy mt-2">
+              Dr. Varun Santosh
+            </h3>
           </div>
+          <p class="text-sm sm:text-base font-medium text-gs-muted sm:text-right">
+            Planning Board Member, Govt. of Kerala
+          </p>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- 5. SECTION 3: PROGRAM SCHEDULE (White #FFFFFF Band) -->
+  <!-- 4. SECTION 3: PROGRAM SCHEDULE (White #FFFFFF Band) -->
   <section id="schedule" class="bg-gs-white border-b border-gs-border py-12 sm:py-16">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       
@@ -527,7 +869,7 @@
     </div>
   </section>
 
-  <!-- 6. SECTION 4: CHIEF GUEST & SPEAKERS DIRECTORY (Light Gray #F8F9FA Band) -->
+  <!-- 5. SECTION 4: CHIEF GUEST & SPEAKERS DIRECTORY (Light Gray #F8F9FA Band) -->
   <section id="speakers" class="bg-gs-gray border-b border-gs-border py-12 sm:py-16">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       
@@ -644,7 +986,7 @@
     </div>
   </section>
 
-  <!-- 7. SECTION 5: REGISTRATION & VENUE (White #FFFFFF Band) -->
+  <!-- 6. SECTION 5: REGISTRATION & VENUE (White #FFFFFF Band) -->
   <section id="registration" class="bg-gs-white border-b border-gs-border py-12 sm:py-16">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       
@@ -774,8 +1116,8 @@
         name: 'Dr. Varun Santosh',
         affiliation: 'Planning Board Member, Govt. of Kerala',
         time: 'January 12, 2027 • Inaugural & Special Address',
-        title: 'National Mathematical Day Celebrations — Kerala School of Mathematics',
-        bio: 'Dr. Varun Santosh graces the National Mathematical Day Celebrations and the Dr. P. P. Divakaran Memorial Lecture at the Kerala School of Mathematics as Chief Guest.'
+        title: 'National Mathematics Day Celebrations — Kerala School of Mathematics',
+        bio: 'Dr. Varun Santosh graces the National Mathematics Day Celebrations and the Dr. P. P. Divakaran Memorial Lecture at the Kerala School of Mathematics as Chief Guest.'
       },
       sundareswaran: {
         role: 'Dr. P. P. Divakaran Memorial Lecture Speaker',
