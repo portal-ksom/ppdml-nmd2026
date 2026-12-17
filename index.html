@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. P. P. Divakaran Memorial Lecture | KSoM NMD 2027</title>
+
+  <!-- Google Fonts: Lora & Merriweather for Academic Headings + Roboto for Google Sites UI & Body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gs: {
+              white: '#FFFFFF',
+              gray: '#F8F9FA',
+              border: '#DADCE0',
+              text: '#202124',
+              muted: '#5F6368',
+              blue: '#1A73E8',
+              blueHover: '#1557B0',
+              navy: '#162B4D',
+              indigo: '#1E3A6E',
+              gold: '#C59B27',
+              goldLight: '#FBF6E8',
+              plum: '#3C0C47',
+            }
+          },
+          fontFamily: {
+            heading: ['"Merriweather"', '"Lora"', 'Georgia', 'serif'],
+            serif: ['"Lora"', 'Georgia', 'serif'],
+            sans: ['"Roboto"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            'gs-nav': '0 1px 3px 0 rgba(60, 64, 67, 0.16), 0 4px 8px 3px rgba(60, 64, 67, 0.08)',
+            'gs-card': '0 1px 2px 0 rgba(60, 64, 67, 0.14), 0 1px 3px 1px rgba(60, 64, 67, 0.08)',
+            'gs-card-hover': '0 4px 12px 0 rgba(60, 64, 67, 0.18), 0 1px 4px 0 rgba(60, 64, 67, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      color: #202124;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    /* Google Sites active navigation link underline */
+    .gs-nav-link {
+      position: relative;
+      height: 64px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 14px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #3C4043;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .gs-nav-link:hover {
+      color: #162B4D;
+      background-color: #F1F3F4;
+    }
+    .gs-nav-link.active {
+      color: #162B4D;
+      font-weight: 700;
+    }
+    .gs-nav-link.active::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 12px;
+      right: 12px;
+      height: 3px;
+      background-color: #1A73E8;
+      border-radius: 3px 3px 0 0;
+    }
+
+    /* Offset anchor targets for 64px sticky navbar */
+    section[id] {
+      scroll-margin-top: 64px;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gs-blue/15 selection:text-gs-navy">
+
+  <!-- 1. GOOGLE SITES STICKY TOP NAVIGATION BAR (Height: 64px) -->
+  <header id="topNavbar" class="no-print sticky top-0 z-40 h-16 bg-gs-white border-b border-gs-border transition-shadow duration-200">
+    <div class="max-w-6xl mx-auto h-full px-4 sm:px-6 flex items-center justify-between gap-3">
+      
+      <!-- Left: KSoM Circular Emblem + Site Title -->
+      <a href="#home" class="flex items-center gap-3 shrink-0 group focus:outline-none">
+        <!-- Custom Inline SVG of Circular Kerala School of Mathematics Emblem -->
+        <div class="w-10 h-10 sm:w-11 sm:h-11 shrink-0">
+          <svg viewBox="0 0 160 160" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kerala School of Mathematics Emblem">
+            <circle cx="80" cy="80" r="76" fill="#FFFFFF" stroke="#162B4D" stroke-width="3" />
+            <circle cx="80" cy="80" r="71" fill="none" stroke="#C59B27" stroke-width="2" />
+            <circle cx="80" cy="80" r="54" fill="#EDF3FA" stroke="#162B4D" stroke-width="1.8" />
+            <defs>
+              <path id="navSealTop" d="M 19,80 A 61,61 0 1,1 141,80" />
+              <path id="navSealBottom" d="M 24,88 A 58,58 0 0,0 136,88" />
+            </defs>
+            <text fill="#162B4D" font-family="Roboto, sans-serif" font-size="7.5" font-weight="700" letter-spacing="0.8">
+              <textPath href="#navSealTop" startOffset="50%" text-anchor="middle">KERALA SCHOOL OF MATHEMATICS</textPath>
+            </text>
+            <text fill="#8E6912" font-family="sans-serif" font-size="7.2" font-weight="700">
+              <textPath href="#navSealBottom" startOffset="50%" text-anchor="middle">കേരള ഗണിത സരണി</textPath>
+            </text>
+            <!-- Traditional Red-Tiled Kerala Pavilion Roof & Pillars -->
+            <polygon points="80,35 35,64 125,64" fill="#B83B24" stroke="#162B4D" stroke-width="1.6" stroke-linejoin="round" />
+            <polygon points="80,35 55,64 105,64" fill="#D14B32" stroke="#162B4D" stroke-width="1.2" stroke-linejoin="round" />
+            <circle cx="80" cy="32" r="2.8" fill="#C59B27" />
+            <rect x="40" y="64" width="80" height="4.5" fill="#D9B44A" stroke="#162B4D" stroke-width="1.2" />
+            <rect x="47" y="68.5" width="5.5" height="22" fill="#FFFFFF" stroke="#162B4D" stroke-width="1.3" />
+            <rect x="63" y="68.5" width="5.5" height="22" fill="#FFFFFF" stroke="#162B4D" stroke-width="1.3" />
+            <rect x="91.5" y="68.5" width="5.5" height="22" fill="#FFFFFF" stroke="#162B4D" stroke-width="1.3" />
+            <rect x="107.5" y="68.5" width="5.5" height="22" fill="#FFFFFF" stroke="#162B4D" stroke-width="1.3" />
+            <rect x="72" y="72" width="16" height="18.5" fill="#1E3A6E" rx="1.5" />
+            <rect x="40" y="90.5" width="80" height="5" fill="#C59B27" stroke="#162B4D" stroke-width="1.2" />
+            <rect x="45" y="99" width="70" height="12" rx="2" fill="#FBF6E8" stroke="#C59B27" stroke-width="1.2" />
+            <text x="80" y="108" text-anchor="middle" fill="#162B4D" font-family="serif" font-size="8" font-weight="700">त्रेतामध्यगतो तर्कः ।</text>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-sans font-medium text-base sm:text-lg text-gs-text tracking-tight group-hover:text-gs-navy transition-colors">
+            KSoM <span class="text-gs-muted font-normal">|</span> <span class="font-bold text-gs-navy">NMD 2027</span>
+          </span>
+          <span class="hidden sm:block text-[11px] text-gs-muted leading-none">
+            Kerala School of Mathematics
+          </span>
+        </div>
+      </a>
+
+      <!-- Right: Desktop Navigation Links + Expandable Search + Mobile Menu Toggle -->
+      <div class="flex items-center gap-1">
+        <nav class="hidden md:flex items-center" aria-label="Primary Navigation">
+          <a href="#home" class="gs-nav-link active" data-section="home">Home</a>
+          <a href="#about" class="gs-nav-link" data-section="about">About</a>
+          <a href="#schedule" class="gs-nav-link" data-section="schedule">Schedule</a>
+          <a href="#speakers" class="gs-nav-link" data-section="speakers">Speakers</a>
+          <a href="#registration" class="gs-nav-link" data-section="registration">Registration</a>
+          <a href="#venue" class="gs-nav-link" data-section="venue">Venue</a>
+        </nav>
+
+        <!-- Expandable Google Sites Search Input -->
+        <div class="relative flex items-center ml-1">
+          <div id="searchInputWrap" class="hidden items-center bg-gs-gray border border-gs-border rounded-full px-3 py-1 mr-1 transition-all">
+            <svg class="w-4 h-4 text-gs-muted mr-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input id="siteSearchInput" type="search" placeholder="Search talks, speakers..." oninput="handleSiteSearch(this.value)"
+                   class="bg-transparent text-sm text-gs-text placeholder-gs-muted focus:outline-none w-36 sm:w-48" />
+            <button onclick="clearSiteSearch()" class="text-gs-muted hover:text-gs-text ml-1 text-xs font-bold" title="Clear search">&times;</button>
+          </div>
+          <button id="searchToggleBtn" onclick="toggleSiteSearch()" class="p-2.5 rounded-full text-gs-muted hover:text-gs-text hover:bg-gs-gray transition-colors" aria-label="Search this site" title="Search this site">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobileMenuBtn" onclick="toggleMobileDrawer()" class="md:hidden p-2.5 rounded-full text-gs-muted hover:text-gs-text hover:bg-gs-gray transition-colors" aria-label="Open navigation menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Live Search Results Dropdown Bar -->
+    <div id="searchResultsBar" class="hidden bg-gs-white border-b border-gs-border shadow-gs-nav">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3">
+        <div class="flex items-center justify-between mb-2">
+          <span id="searchResultsCount" class="text-xs font-medium uppercase tracking-wider text-gs-muted">Search Results</span>
+          <button onclick="clearSiteSearch()" class="text-xs text-gs-blue hover:underline font-medium">Close Search</button>
+        </div>
+        <div id="searchResultsList" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="no-print fixed inset-0 z-50 hidden">
+    <div onclick="toggleMobileDrawer()" class="fixed inset-0 bg-black/40 backdrop-blur-[1px]"></div>
+    <aside class="relative w-72 max-w-[82vw] h-full bg-gs-white shadow-2xl flex flex-col z-10">
+      <div class="h-16 px-4 border-b border-gs-border flex items-center justify-between">
+        <span class="font-bold text-gs-navy text-base">KSoM | NMD 2027</span>
+        <button onclick="toggleMobileDrawer()" class="p-2 rounded-full text-gs-muted hover:bg-gs-gray" aria-label="Close menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <nav class="flex-1 py-2 overflow-y-auto">
+        <a href="#home" onclick="toggleMobileDrawer()" class="block px-6 py-3 text-sm font-medium text-gs-navy bg-gs-blue/10 border-r-4 border-gs-blue">Home</a>
+        <a href="#about" onclick="toggleMobileDrawer()" class="block px-6 py-3 text-sm font-medium text-gs-text hover:bg-gs-gray">About</a>
+        <a href="#schedule" onclick="toggleMobileDrawer()" class="block px-6 py-3 text-sm font-medium text-gs-text hover:bg-gs-gray">Schedule</a>
+        <a href="#speakers" onclick="toggleMobileDrawer()" class="block px-6 py-3 text-sm font-medium text-gs-text hover:bg-gs-gray">Speakers</a>
+        <a href="#registration" onclick="toggleMobileDrawer()" class="block px-6 py-3 text-sm font-medium text-gs-text hover:bg-gs-gray">Registration</a>
+        <a href="#venue" onclick="toggleMobileDrawer()" class="block px-6 py-3 text-sm font-medium text-gs-text hover:bg-gs-gray">Venue</a>
+      </nav>
+      <div class="p-4 border-t border-gs-border text-xs text-gs-muted">
+        January 12, 2027 • Kunnamangalam, Kozhikode
+      </div>
+    </aside>
+  </div>
+
+  <!-- 2. FULL-WIDTH HERO BANNER (Google Sites Institutional Banner Style) -->
+  <section id="home" class="relative bg-gradient-to-br from-[#10203B] via-gs-navy to-gs-indigo text-white overflow-hidden border-b border-gs-border">
+    
+    <!-- Architectural SVG Backdrop of KSoM Red-Tiled Courtyard Campus & Mathematical Watermarks -->
+    <div class="pointer-events-none absolute inset-0 overflow-hidden select-none" aria-hidden="true">
+      <svg viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice" class="w-full h-full opacity-25" xmlns="http://www.w3.org/2000/svg">
+        <!-- Subtle Mathematical Formulas & Pi Watermarks -->
+        <g fill="#EBD494" font-family="Lora, Georgia, serif">
+          <text x="95" y="105" font-size="88" font-weight="700" opacity="0.45">π</text>
+          <text x="1240" y="110" font-size="76" font-style="italic" opacity="0.4">e</text>
+          <text x="190" y="75" font-size="16" font-style="italic" opacity="0.55">π/4 = 1 − 1/3 + 1/5 − 1/7 + 1/9 − ···</text>
+          <text x="980" y="75" font-size="16" font-style="italic" opacity="0.55">sin x = x − x³/3! + x⁵/5! − x⁷/7! + ···</text>
+          <text x="1030" y="135" font-size="15" font-style="italic" opacity="0.45">e = 1 + 1/1! + 1/2! + 1/3! + ···</text>
+        </g>
+
+        <!-- Geometric Construction Circles -->
+        <circle cx="150" cy="110" r="95" fill="none" stroke="#C59B27" stroke-width="0.9" stroke-dasharray="4 4" opacity="0.45" />
+        <circle cx="1275" cy="115" r="105" fill="none" stroke="#C59B27" stroke-width="0.9" stroke-dasharray="4 4" opacity="0.45" />
+
+        <!-- Subtle Architectural Silhouette of KSoM Red-Tiled Courtyard Pavilion along Bottom -->
+        <g transform="translate(0, 265)">
+          <!-- Left Wing Colonnade -->
+          <polygon points="80,95 115,65 565,65 585,95" fill="#C84B31" opacity="0.7" />
+          <rect x="95" y="95" width="475" height="45" fill="#E6ECF5" opacity="0.35" />
+          <!-- Central Octagonal Mandapam Pavilion -->
+          <polygon points="720,32 630,90 810,90" fill="#D45338" opacity="0.8" />
+          <rect x="645" y="90" width="150" height="50" fill="#FFFFFF" opacity="0.4" />
+          <!-- Right Wing Colonnade -->
+          <polygon points="855,95 875,65 1325,65 1360,95" fill="#C84B31" opacity="0.7" />
+          <rect x="870" y="95" width="475" height="45" fill="#E6ECF5" opacity="0.35" />
+          <!-- Courtyard Lawn Horizon -->
+          <rect x="0" y="140" width="1440" height="60" fill="#0B172A" opacity="0.65" />
+        </g>
+      </svg>
+    </div>
+
+    <!-- Hero Content Container -->
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-20 text-center">
+      
+      <!-- Institutional Header -->
+      <p class="font-sans font-bold text-xs sm:text-sm tracking-[0.18em] uppercase text-[#F3D88C]">
+        KERALA SCHOOL OF MATHEMATICS
+      </p>
+      <p class="font-serif italic text-sm sm:text-base text-white/85 mt-1">
+        A joint venture of Dept. of S&amp;T, Govt. of Keralam and DAE, Govt. of India
+      </p>
+
+      <!-- Gold Horizontal Accent Bar -->
+      <div class="w-24 h-1 bg-gs-gold mx-auto my-5 rounded-full"></div>
+
+      <!-- Main Event Title -->
+      <h1 class="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-white leading-tight tracking-tight max-w-3xl mx-auto">
+        Dr. P. P. Divakaran Memorial Lecture
+      </h1>
+
+      <!-- Event Series Subtitle -->
+      <p class="font-serif italic text-lg sm:text-xl md:text-2xl text-white/90 mt-3">
+        (part of National Mathematical Day Celebrations)
+      </p>
+
+      <!-- Prominent Date Pill / Badge -->
+      <div class="mt-6">
+        <span class="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-gs-gold/80 text-[#F8E2A2] font-heading font-bold text-base sm:text-lg tracking-wide shadow-sm">
+          <svg class="w-4 h-4 text-gs-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          <span>January 12, 2027</span>
+        </span>
+      </div>
+
+      <!-- Hero Action Buttons -->
+      <div class="no-print mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+        <a href="https://www.ksom.res.in" target="_blank" rel="noopener noreferrer"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-gs-blue hover:bg-gs-blueHover text-white font-sans font-medium text-sm sm:text-base shadow-md transition-all">
+          <span>Register at www.ksom.res.in</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+
+        <button onclick="downloadICS()"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-white/10 hover:bg-white/20 text-white border border-white/40 font-sans font-medium text-sm sm:text-base transition-all">
+          <svg class="w-4 h-4 text-[#F3D88C]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          <span>Download Schedule (.ics)</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. SECTION 1: ABOUT THE EVENT & MEMORIAL TRIBUTE (White #FFFFFF Band) -->
+  <section id="about" class="bg-gs-white border-b border-gs-border py-12 sm:py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      
+      <!-- Google Sites Section Header -->
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-gs-blue">About the Event</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-gs-navy mt-1">
+          National Mathematical Day &amp; Memorial Tribute
+        </h2>
+        <div class="w-16 h-0.5 bg-gs-gold mt-3"></div>
+      </div>
+
+      <!-- Two-Column Google Sites Layout (4 Cols Left / 8 Cols Right) -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left Column (4 Cols): Bordered Memorial Card for Dr. P. P. Divakaran -->
+        <div class="md:col-span-4 bg-[#FFFFFF] border border-gs-border rounded-lg p-5 shadow-gs-card text-center">
+          <!-- Uploaded Portrait Image of Dr. P. P. Divakaran -->
+          <div class="w-52 sm:w-60 aspect-[3/4] mx-auto overflow-hidden bg-white">
+            <img src="Dr. PPD_2.jpeg" alt="Dr. P. P. Divakaran"
+                 onerror="this.onerror=null;this.src='https://placehold.co/300x400/FFFFFF/162B4D?text=Dr.+P.+P.+Divakaran';"
+                 class="w-full h-full object-cover object-center" />
+          </div>
+          <p class="text-[11px] italic text-gs-muted mt-2">
+            Dr. P. P. Divakaran — Theoretical Physicist &amp; Historian of Indian Mathematics
+          </p>
+
+          <h3 class="font-heading font-bold text-base text-gs-navy mt-3">
+            In Memoriam: Dr. P. P. Divakaran
+          </h3>
+          <p class="text-xs text-gs-muted leading-relaxed mt-2">
+            Honoring the enduring scholarly legacy of <strong>Dr. P. P. Divakaran</strong>, renowned theoretical physicist and historian of Indian mathematics whose seminal works—including <em>The Mathematics of India: Concepts, Methods, Connections</em>—illuminated the analytical foundations of classical and Kerala mathematical traditions.
+          </p>
+        </div>
+
+        <!-- Right Column (8 Cols): Event Overview + Chief Guest Callout Box -->
+        <div class="md:col-span-8 space-y-6">
+          <div class="space-y-4 text-gs-text text-[15px] sm:text-base leading-relaxed">
+            <p>
+              As part of the annual <strong>National Mathematical Day Celebrations</strong>, the <strong>Kerala School of Mathematics (KSoM)</strong> cordially invites faculty members, research scholars, students, and mathematics enthusiasts to a special one-day academic symposium on <strong>January 12, 2027</strong>.
+            </p>
+            <p>
+              The program brings together distinguished mathematicians and historians of science to explore foundational ideas in number theory, mathematical analysis, classical Sanskrit commentaries on Āryabhaṭa, and the rich intellectual heritage of the Kerala School of Mathematics from the 14<sup>th</sup> to the 19<sup>th</sup> century.
+            </p>
+          </div>
+
+          <!-- Google Sites Style Callout Box for Chief Guest -->
+          <div class="bg-gs-gray border border-gs-border border-l-4 border-l-gs-navy rounded-lg p-5 sm:p-6 shadow-gs-card">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <span class="inline-block px-2.5 py-0.5 rounded bg-gs-navy text-white text-[11px] font-bold uppercase tracking-wider mb-2">
+                  Chief Guest
+                </span>
+                <h3 class="font-heading font-bold text-xl sm:text-2xl text-gs-navy">
+                  Dr. Varun Santosh
+                </h3>
+                <p class="text-sm sm:text-base font-medium text-gs-muted mt-0.5">
+                  Planning Board Member, Govt. of Kerala
+                </p>
+              </div>
+              <div class="shrink-0">
+                <button onclick="openPersonModal('varun')" class="no-print inline-flex items-center gap-1.5 text-sm font-medium text-gs-blue hover:text-gs-blueHover hover:underline">
+                  <span>View Profile</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. SECTION 2: MEMORIAL LECTURE SPOTLIGHT (Light Gray #F8F9FA Band) -->
+  <section id="memorial-spotlight" class="bg-gs-gray border-b border-gs-border py-12 sm:py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-widest text-gs-gold">Featured Afternoon Keynote</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-gs-navy mt-1">
+          Dr. P. P. Divakaran Memorial Lecture
+        </h2>
+      </div>
+
+      <!-- Featured Horizontal Academic Card with Left Gold/Navy Accent Border -->
+      <div class="bg-gs-white border border-gs-border border-l-[6px] border-l-gs-gold rounded-lg p-6 sm:p-8 shadow-gs-card">
+        <div class="flex flex-col md:flex-row items-center md:items-start justify-between gap-6">
+          
+          <!-- Left / Main Details -->
+          <div class="flex-1 text-center md:text-left">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gs-plum text-white text-xs font-bold tracking-wide uppercase">
+              <span>DR. P. P. DIVAKARAN MEMORIAL LECTURE</span>
+              <span>•</span>
+              <span>3:30 PM – 4:30 PM</span>
+            </span>
+
+            <h3 class="font-serif italic font-bold text-2xl sm:text-3xl text-gs-navy mt-4 leading-snug">
+              The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity
+            </h3>
+
+            <div class="mt-4">
+              <p class="font-sans font-bold text-lg sm:text-xl text-gs-text">
+                Prof. N. K. Sundareswaran
+              </p>
+              <p class="font-serif italic text-base text-gs-muted">
+                University of Calicut
+              </p>
+            </div>
+
+            <!-- Interactive Toggle for Scholarly Context -->
+            <div class="no-print mt-5">
+              <button id="contextToggleBtn" onclick="toggleLectureContext()"
+                      class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-gs-border bg-gs-gray hover:bg-gray-200/70 text-gs-blue font-medium text-sm transition-colors">
+                <svg id="contextChevron" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+                <span>Session Details &amp; Topic Context</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Circular Portrait Illustration of Prof. N. K. Sundareswaran -->
+          <div class="shrink-0 flex flex-col items-center">
+            <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-[#E5C97B] via-gs-gold to-[#9A7414] shadow-md">
+              <div class="w-full h-full rounded-full overflow-hidden border-2 border-white bg-[#D8C7A8]">
+                <svg viewBox="0 0 140 140" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prof. N. K. Sundareswaran">
+                  <defs>
+                    <radialGradient id="sundareswaranBg" cx="50%" cy="40%" r="60%">
+                      <stop offset="0%" stop-color="#E7D8BA" />
+                      <stop offset="100%" stop-color="#B09B76" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="140" height="140" fill="url(#sundareswaranBg)" />
+                  <!-- Academic Shirt -->
+                  <path d="M16 140 C22 108 42 98 70 98 C98 98 118 108 124 140 Z" fill="#6889A8" stroke="#2D3E52" stroke-width="1.2" />
+                  <path d="M52 99 L70 116 L88 99" fill="#96B1CC" stroke="#2D3E52" stroke-width="1" />
+                  <rect x="58" y="84" width="24" height="18" rx="6" fill="#B57E5A" />
+                  <!-- Head -->
+                  <path d="M44 62 C44 36 55 24 70 24 C85 24 96 36 96 62 C96 86 85 100 70 100 C55 100 44 86 44 62 Z" fill="#C48B65" />
+                  <!-- Hair -->
+                  <path d="M43 60 C42 36 52 20 70 20 C88 20 98 36 97 60 C95 44 88 34 70 34 C52 34 45 44 43 60 Z" fill="#2A2726" />
+                  <!-- Tilak -->
+                  <ellipse cx="70" cy="46" rx="1.6" ry="3.5" fill="#EBD8A8" />
+                  <!-- Eyes & Eyeglasses -->
+                  <path d="M52 54 Q59 51 65 54" stroke="#2A2726" stroke-width="2" fill="none" />
+                  <path d="M75 54 Q81 51 88 54" stroke="#2A2726" stroke-width="2" fill="none" />
+                  <circle cx="59" cy="60" r="2.2" fill="#1E1815" />
+                  <circle cx="81" cy="60" r="2.2" fill="#1E1815" />
+                  <g stroke="#24201E" stroke-width="1.5" fill="rgba(255,255,255,0.1)">
+                    <rect x="49" y="54" width="18" height="12" rx="3" />
+                    <rect x="73" y="54" width="18" height="12" rx="3" />
+                    <line x1="67" y1="59" x2="73" y2="59" />
+                  </g>
+                  <!-- Nose -->
+                  <path d="M70 59 L68 72 L73 73" stroke="#8B5A3A" stroke-width="1.3" fill="none" />
+                  <!-- Salt-and-Pepper Beard -->
+                  <path d="M45 68 C45 92 55 105 70 106 C85 105 95 92 95 68 C92 78 85 83 78 80 C73 77 67 77 62 80 C55 83 48 78 45 68 Z" fill="#C9C6C1" stroke="#6E6B66" stroke-width="0.9" />
+                  <path d="M58 81 Q70 76 82 81" stroke="#5A5753" stroke-width="2" fill="none" />
+                </svg>
+              </div>
+            </div>
+            <span class="mt-2 text-xs font-medium text-gs-muted">Keynote Speaker</span>
+          </div>
+
+        </div>
+
+        <!-- Expandable Scholarly Context Panel -->
+        <div id="lectureContextPanel" class="hidden mt-6 pt-5 border-t border-gs-border text-sm sm:text-[15px] text-gs-text leading-relaxed">
+          <div class="bg-gs-goldLight/60 border border-gs-gold/40 rounded-md p-4 space-y-2">
+            <h4 class="font-heading font-bold text-gs-navy text-base">
+              Scholarly Context: Bhāskara I’s <em>Āryabhaṭīyabhāṣya</em> &amp; the Kerala Tradition
+            </h4>
+            <p>
+              Composed in 629 CE by Bhāskara I, the <em>Āryabhaṭīyabhāṣya</em> is the earliest surviving prose commentary on Āryabhaṭa’s <em>Āryabhaṭīya</em> (499 CE) and a foundational text in the mathematical heritage of Kerala. It provides worked examples, methodological justifications, and conceptual clarity for algorithmic rules in arithmetic, algebra (<em>kuṭṭaka</em>), geometry, and trigonometry.
+            </p>
+            <p class="text-gs-muted text-xs sm:text-sm">
+              <strong>Speaker Note:</strong> Prof. N. K. Sundareswaran (Department of Sanskrit, University of Calicut) has extensively researched classical Sanskrit scientific literature and Kerala’s mathematical commentarial lineage.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. SECTION 3: PROGRAM SCHEDULE (White #FFFFFF Band) -->
+  <section id="schedule" class="bg-gs-white border-b border-gs-border py-12 sm:py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      
+      <!-- Section Header + Filter Controls -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gs-blue">Symposium Timetable</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-gs-navy mt-1">
+            Program Schedule — January 12, 2027
+          </h2>
+        </div>
+
+        <!-- Interactive Filter Pills & Add to Calendar -->
+        <div class="no-print flex flex-wrap items-center gap-2">
+          <div class="inline-flex rounded-md border border-gs-border bg-gs-gray p-1" role="group" aria-label="Filter Schedule">
+            <button onclick="filterSchedule('all')" id="filterAll" class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium bg-gs-navy text-white shadow-sm transition-colors">
+              All Sessions
+            </button>
+            <button onclick="filterSchedule('morning')" id="filterMorning" class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium text-gs-text hover:bg-white transition-colors">
+              Morning Session
+            </button>
+            <button onclick="filterSchedule('memorial')" id="filterMemorial" class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium text-gs-text hover:bg-white transition-colors">
+              Memorial Lecture
+            </button>
+          </div>
+
+          <button onclick="downloadICS()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md border border-gs-border bg-gs-white hover:bg-gs-gray text-gs-navy text-xs sm:text-sm font-medium shadow-sm transition-colors">
+            <svg class="w-4 h-4 text-gs-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span>Add to Calendar (.ics)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Structured Google Sites Schedule Cards (Chronological Order) -->
+      <div id="scheduleList" class="space-y-4">
+        
+        <!-- Session 1: 10:00 AM - 11:00 AM -->
+        <article data-category="morning" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <!-- Time & Session Badge -->
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">
+                Morning Session
+              </span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">
+                10:00 AM – 11:00 AM
+              </p>
+            </div>
+
+            <!-- Divider -->
+            <div class="hidden md:block w-px h-14 bg-gs-border"></div>
+
+            <!-- Talk Title & Speaker -->
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">
+                Irrationality of π and e
+              </h3>
+              <p class="font-sans font-medium text-sm sm:text-base text-gs-navy mt-1">
+                Prof. A Sankaranarayanan <span class="text-gs-muted font-normal">— KSoM</span>
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Session 2: 11:30 AM - 12:30 PM -->
+        <article data-category="morning" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <!-- Time & Session Badge -->
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">
+                Morning Session
+              </span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">
+                11:30 AM – 12:30 PM
+              </p>
+            </div>
+
+            <!-- Divider -->
+            <div class="hidden md:block w-px h-14 bg-gs-border"></div>
+
+            <!-- Talk Title & Speaker -->
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">
+                On the history of Kerala School of Mathematics from 14<sup>th</sup> century to 19<sup>th</sup>
+              </h3>
+              <p class="font-sans font-medium text-sm sm:text-base text-gs-navy mt-1">
+                Prof. A J Parameswaran <span class="text-gs-muted font-normal">— KSoM</span>
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Session 3: 03:30 PM - 04:30 PM (Memorial Lecture) -->
+        <article data-category="memorial" class="schedule-item bg-gs-goldLight/45 border border-gs-gold/60 border-l-4 border-l-gs-plum rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <!-- Time & Session Badge -->
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-plum text-white text-xs font-bold uppercase tracking-wide mb-1.5">
+                Dr. P. P. Divakaran Memorial Lecture
+              </span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">
+                03:30 PM – 04:30 PM
+              </p>
+            </div>
+
+            <!-- Divider -->
+            <div class="hidden md:block w-px h-14 bg-gs-gold/40"></div>
+
+            <!-- Talk Title & Speaker -->
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-navy">
+                The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity
+              </h3>
+              <p class="font-sans font-medium text-sm sm:text-base text-gs-text mt-1">
+                Prof. N. K. Sundareswaran <span class="text-gs-muted font-normal">— University of Calicut</span>
+              </p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. SECTION 4: CHIEF GUEST & SPEAKERS DIRECTORY (Light Gray #F8F9FA Band) -->
+  <section id="speakers" class="bg-gs-gray border-b border-gs-border py-12 sm:py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-gs-blue">Distinguished Guests &amp; Faculty</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-gs-navy mt-1">
+          Chief Guest &amp; Speakers
+        </h2>
+        <p class="text-sm text-gs-muted mt-1">Click on any profile card to view session details and institutional affiliation.</p>
+      </div>
+
+      <!-- 4-Column Responsive Google Sites Card Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        
+        <!-- Card 1: Dr. Varun Santosh (Chief Guest) -->
+        <button onclick="openPersonModal('varun')" class="text-left bg-gs-white border border-gs-border rounded-lg p-5 shadow-gs-card hover:shadow-gs-card-hover hover:border-gs-blue/60 transition-all flex flex-col justify-between group focus:outline-none">
+          <div>
+            <div class="w-16 h-16 rounded-full bg-gs-navy text-white flex items-center justify-center font-heading font-bold text-lg mb-4 border-2 border-gs-gold shadow-sm">
+              VS
+            </div>
+            <span class="inline-block px-2 py-0.5 rounded bg-gs-navy text-white text-[11px] font-bold uppercase tracking-wider mb-2">
+              Chief Guest
+            </span>
+            <h3 class="font-heading font-bold text-lg text-gs-text group-hover:text-gs-blue transition-colors">
+              Dr. Varun Santosh
+            </h3>
+            <p class="text-sm text-gs-muted mt-1">
+              Planning Board Member, Govt. of Kerala
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gs-border flex items-center justify-between text-xs font-medium text-gs-blue">
+            <span>Session &amp; Role</span>
+            <span>&rarr;</span>
+          </div>
+        </button>
+
+        <!-- Card 2: Prof. N. K. Sundareswaran (Memorial Lecture Speaker) -->
+        <button onclick="openPersonModal('sundareswaran')" class="text-left bg-gs-white border border-gs-border rounded-lg p-5 shadow-gs-card hover:shadow-gs-card-hover hover:border-gs-blue/60 transition-all flex flex-col justify-between group focus:outline-none">
+          <div>
+            <div class="w-16 h-16 rounded-full bg-gs-plum text-white flex items-center justify-center font-heading font-bold text-lg mb-4 border-2 border-gs-gold shadow-sm">
+              NKS
+            </div>
+            <span class="inline-block px-2 py-0.5 rounded bg-gs-plum text-white text-[11px] font-bold uppercase tracking-wider mb-2">
+              Memorial Lecture Speaker
+            </span>
+            <h3 class="font-heading font-bold text-lg text-gs-text group-hover:text-gs-blue transition-colors">
+              Prof. N. K. Sundareswaran
+            </h3>
+            <p class="text-sm text-gs-muted mt-1">
+              University of Calicut
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gs-border flex items-center justify-between text-xs font-medium text-gs-blue">
+            <span>3:30 PM – 4:30 PM</span>
+            <span>&rarr;</span>
+          </div>
+        </button>
+
+        <!-- Card 3: Prof. A Sankaranarayanan (Morning Session Speaker) -->
+        <button onclick="openPersonModal('sankaranarayanan')" class="text-left bg-gs-white border border-gs-border rounded-lg p-5 shadow-gs-card hover:shadow-gs-card-hover hover:border-gs-blue/60 transition-all flex flex-col justify-between group focus:outline-none">
+          <div>
+            <div class="w-16 h-16 rounded-full bg-gs-indigo text-white flex items-center justify-center font-heading font-bold text-lg mb-4 border-2 border-gs-border shadow-sm">
+              AS
+            </div>
+            <span class="inline-block px-2 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-[11px] font-bold uppercase tracking-wider mb-2">
+              Morning Session Speaker
+            </span>
+            <h3 class="font-heading font-bold text-lg text-gs-text group-hover:text-gs-blue transition-colors">
+              Prof. A Sankaranarayanan
+            </h3>
+            <p class="text-sm text-gs-muted mt-1">
+              Kerala School of Mathematics
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gs-border flex items-center justify-between text-xs font-medium text-gs-blue">
+            <span>10:00 AM – 11:00 AM</span>
+            <span>&rarr;</span>
+          </div>
+        </button>
+
+        <!-- Card 4: Prof. A J Parameswaran (Morning Session Speaker) -->
+        <button onclick="openPersonModal('parameswaran')" class="text-left bg-gs-white border border-gs-border rounded-lg p-5 shadow-gs-card hover:shadow-gs-card-hover hover:border-gs-blue/60 transition-all flex flex-col justify-between group focus:outline-none">
+          <div>
+            <div class="w-16 h-16 rounded-full bg-gs-indigo text-white flex items-center justify-center font-heading font-bold text-lg mb-4 border-2 border-gs-border shadow-sm">
+              AJP
+            </div>
+            <span class="inline-block px-2 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-[11px] font-bold uppercase tracking-wider mb-2">
+              Morning Session Speaker
+            </span>
+            <h3 class="font-heading font-bold text-lg text-gs-text group-hover:text-gs-blue transition-colors">
+              Prof. A J Parameswaran
+            </h3>
+            <p class="text-sm text-gs-muted mt-1">
+              Kerala School of Mathematics
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gs-border flex items-center justify-between text-xs font-medium text-gs-blue">
+            <span>11:30 AM – 12:30 PM</span>
+            <span>&rarr;</span>
+          </div>
+        </button>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 7. SECTION 5: REGISTRATION & VENUE (White #FFFFFF Band) -->
+  <section id="registration" class="bg-gs-white border-b border-gs-border py-12 sm:py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-gs-blue">Participation &amp; Location</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-gs-navy mt-1">
+          Registration &amp; Venue
+        </h2>
+      </div>
+
+      <!-- Two-Column Google Sites Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+        
+        <!-- Left Card: Registration -->
+        <div class="bg-gs-gray border border-gs-border rounded-lg p-6 sm:p-7 shadow-gs-card flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 text-gs-navy font-heading font-bold text-xl mb-3">
+              <svg class="w-5 h-5 text-gs-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <h3>Participant Registration</h3>
+            </div>
+
+            <p class="text-gs-text text-sm sm:text-base leading-relaxed">
+              Registration is open to students, research scholars, faculty members, and interested participants.
+            </p>
+
+            <div class="mt-4 p-4 rounded-md bg-gs-white border border-gs-border">
+              <p class="text-sm font-medium text-gs-text">
+                For Registration, please visit:
+              </p>
+              <a href="https://www.ksom.res.in" target="_blank" rel="noopener noreferrer"
+                 class="inline-block font-bold text-lg text-gs-blue hover:text-gs-blueHover underline underline-offset-4 mt-0.5">
+                www.ksom.res.in
+              </a>
+            </div>
+          </div>
+
+          <div class="no-print mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="https://www.ksom.res.in" target="_blank" rel="noopener noreferrer"
+               class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-gs-blue hover:bg-gs-blueHover text-white font-medium text-sm shadow-sm transition-colors">
+              <span>Visit www.ksom.res.in</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+
+            <button onclick="openRegisterModal()"
+                    class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md border border-gs-navy bg-gs-white hover:bg-gs-navy hover:text-white text-gs-navy font-medium text-sm transition-colors">
+              <span>Quick Participant Pass</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Card: Venue & Campus -->
+        <div id="venue" class="bg-gs-gray border border-gs-border rounded-lg overflow-hidden shadow-gs-card flex flex-col justify-between p-5 sm:p-6">
+          <div>
+            <!-- Uploaded KSoM Campus Photograph -->
+            <div class="w-full aspect-[3/2] sm:aspect-[16/10] overflow-hidden rounded-lg border border-[#DADCE0] bg-[#F1F3F4] shadow-sm mb-2">
+              <img src="IMG_8670.jpg"
+                   alt="Kerala School of Mathematics (KSoM) campus in Kozhikode showing terracotta-tiled walkways and courtyard lawn"
+                   class="w-full h-full object-cover object-center transition-transform duration-300 hover:scale-[1.01]"
+                   loading="lazy"
+                   onerror="this.onerror=null;this.src='https://placehold.co/900x600/DCE7F2/162B4D?text=Kerala+School+of+Mathematics+Campus';" />
+            </div>
+            <p class="text-[11px] italic text-gs-muted mb-5 text-center sm:text-left">
+              Kerala School of Mathematics (KSoM) Campus, Kozhikode, Kerala
+            </p>
+
+            <div class="inline-flex items-center gap-2 text-gs-navy font-heading font-bold text-xl mb-2">
+              <svg class="w-5 h-5 text-gs-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <h3>Venue &amp; Campus</h3>
+            </div>
+            <p class="font-bold text-gs-text text-base">
+              Kerala School of Mathematics (KSoM)
+            </p>
+            <p class="text-sm text-gs-muted mt-1 leading-relaxed">
+              Kunnamangalam P.O., Kozhikode – 673 571, Kerala, India<br />
+              <span class="text-xs">(Located adjacent to IIM Kozhikode campus, ~16 km from Kozhikode Railway Station)</span>
+            </p>
+          </div>
+
+          <div class="no-print mt-5 pt-4 border-t border-gs-border flex flex-wrap items-center justify-between gap-2">
+            <a href="https://maps.google.com/?q=Kerala+School+of+Mathematics+Kunnamangalam+Kozhikode" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 text-sm font-medium text-gs-blue hover:underline">
+              <span>View Campus on Google Maps</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+
+            <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-md border border-gs-border bg-gs-white hover:bg-gray-100 text-gs-text text-xs sm:text-sm font-medium transition-colors">
+              <svg class="w-4 h-4 text-gs-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+              <span>Print Event Page</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Speaker / Chief Guest Detail Modal -->
+  <div id="personModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-[1px] p-4" role="dialog" aria-modal="true" aria-labelledby="personModalName">
+    <div class="relative w-full max-w-lg bg-gs-white border border-gs-border rounded-lg shadow-2xl overflow-hidden">
+      <div class="bg-gs-navy text-white px-6 py-4 flex items-start justify-between gap-4 border-b-2 border-gs-gold">
+        <div>
+          <span id="personModalRole" class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#F3D88C]"></span>
+          <h3 id="personModalName" class="font-heading font-bold text-xl mt-0.5"></h3>
+          <p id="personModalAffiliation" class="text-sm text-white/85 mt-0.5"></p>
+        </div>
+        <button type="button" onclick="closePersonModal()" class="p-1.5 rounded-full text-white/80 hover:text-white hover:bg-white/10 transition-colors" aria-label="Close speaker profile modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-4">
+        <div class="bg-gs-gray border border-gs-border rounded-md p-4">
+          <p id="personModalTime" class="text-xs font-bold uppercase tracking-wider text-gs-blue"></p>
+          <p id="personModalTitle" class="font-serif italic font-semibold text-base sm:text-lg text-gs-navy mt-1"></p>
+        </div>
+        <p id="personModalBio" class="text-sm sm:text-[15px] text-gs-text leading-relaxed"></p>
+        <div class="pt-2 flex justify-end">
+          <button type="button" onclick="closePersonModal()" class="px-5 py-2 rounded-md bg-gs-navy hover:bg-gs-indigo text-white text-sm font-medium transition-colors">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Participant Pass Modal -->
+  <div id="registerModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-[1px] p-4 print:bg-white print:p-0" role="dialog" aria-modal="true" aria-labelledby="registerModalTitle">
+    <div class="relative w-full max-w-md bg-gs-white border border-gs-border rounded-lg shadow-2xl overflow-hidden print:border-0 print:shadow-none">
+      <div class="bg-gs-navy text-white px-6 py-4 flex items-center justify-between gap-4 border-b-2 border-gs-gold">
+        <div>
+          <h3 id="registerModalTitle" class="font-heading font-bold text-lg">Quick Participant Pass</h3>
+          <p class="text-xs text-white/80 mt-0.5">KSoM • January 12, 2027</p>
+        </div>
+        <button type="button" onclick="closeRegisterModal()" class="no-print p-1.5 rounded-full text-white/80 hover:text-white hover:bg-white/10 transition-colors" aria-label="Close registration modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6">
+        <!-- Registration Input Form -->
+        <form id="registrationForm" onsubmit="handleRegistrationSubmit(event)" class="space-y-4">
+          <div>
+            <label for="regName" class="block text-sm font-medium text-gs-text mb-1">Full Name</label>
+            <input id="regName" type="text" required placeholder="e.g., Dr. Ananya Nair"
+                   class="w-full px-3.5 py-2.5 rounded-md border border-gs-border text-sm text-gs-text placeholder-gs-muted focus:outline-none focus:ring-2 focus:ring-gs-blue/40 focus:border-gs-blue" />
+          </div>
+
+          <div>
+            <label for="regRole" class="block text-sm font-medium text-gs-text mb-1">Category</label>
+            <select id="regRole"
+                    class="w-full px-3.5 py-2.5 rounded-md border border-gs-border bg-gs-white text-sm text-gs-text focus:outline-none focus:ring-2 focus:ring-gs-blue/40 focus:border-gs-blue">
+              <option value="Faculty Member">Faculty Member</option>
+              <option value="Research Scholar">Research Scholar</option>
+              <option value="Postgraduate Student">Postgraduate Student</option>
+              <option value="Undergraduate Student">Undergraduate Student</option>
+              <option value="Mathematics Enthusiast">Mathematics Enthusiast</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="regInstitution" class="block text-sm font-medium text-gs-text mb-1">Institution / Affiliation</label>
+            <input id="regInstitution" type="text" required placeholder="e.g., Kerala School of Mathematics"
+                   class="w-full px-3.5 py-2.5 rounded-md border border-gs-border text-sm text-gs-text placeholder-gs-muted focus:outline-none focus:ring-2 focus:ring-gs-blue/40 focus:border-gs-blue" />
+          </div>
+
+          <p class="text-xs text-gs-muted leading-relaxed">
+            This generates a printable reference slip. For official registration, please also visit
+            <a href="https://www.ksom.res.in" target="_blank" rel="noopener noreferrer" class="text-gs-blue hover:underline font-medium">www.ksom.res.in</a>.
+          </p>
+
+          <div class="pt-1 flex items-center justify-end gap-2">
+            <button type="button" onclick="closeRegisterModal()" class="px-4 py-2 rounded-md border border-gs-border text-sm font-medium text-gs-text hover:bg-gs-gray transition-colors">
+              Cancel
+            </button>
+            <button type="submit" class="px-5 py-2 rounded-md bg-gs-blue hover:bg-gs-blueHover text-white text-sm font-medium shadow-sm transition-colors">
+              Generate Pass
+            </button>
+          </div>
+        </form>
+
+        <!-- Generated Pass View -->
+        <div id="registrationPassView" class="hidden space-y-4">
+          <div class="bg-gs-goldLight/60 border-2 border-gs-gold/70 rounded-lg p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2 border-b border-gs-gold/40 pb-2.5">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-gs-navy">Participant Slip</span>
+              <span id="passIdBadge" class="px-2.5 py-0.5 rounded-full bg-gs-navy text-[#F3D88C] text-xs font-mono font-bold"></span>
+            </div>
+            <div>
+              <p id="passName" class="font-heading font-bold text-xl text-gs-navy"></p>
+              <p id="passRole" class="text-sm font-medium text-gs-plum mt-0.5"></p>
+              <p id="passInstitution" class="text-sm text-gs-muted mt-0.5"></p>
+            </div>
+            <div class="pt-2.5 border-t border-gs-gold/40 text-xs text-gs-text space-y-0.5">
+              <p class="font-bold">Dr. P. P. Divakaran Memorial Lecture</p>
+              <p>January 12, 2027 • 10:00 AM – 4:30 PM</p>
+              <p class="text-gs-muted">Kerala School of Mathematics, Kozhikode</p>
+            </div>
+          </div>
+
+          <div class="no-print flex flex-col sm:flex-row gap-2">
+            <button type="button" onclick="window.print()" class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-gs-navy hover:bg-gs-indigo text-white text-sm font-medium transition-colors">
+              <span>Print Pass</span>
+            </button>
+            <button type="button" onclick="resetRegistrationForm()" class="flex-1 px-4 py-2 rounded-md border border-gs-border text-sm font-medium text-gs-text hover:bg-gs-gray transition-colors">
+              Edit Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="no-print fixed bottom-5 right-5 z-50 hidden items-center gap-2 bg-gs-text text-white px-4 py-3 rounded-md shadow-lg text-sm">
+    <span id="toastMessage">Action completed.</span>
+  </div>
+
+  <script>
+    // Structured Data for Search & Speaker Modals
+    const EVENT_PEOPLE = {
+      varun: {
+        role: 'Chief Guest',
+        name: 'Dr. Varun Santosh',
+        affiliation: 'Planning Board Member, Govt. of Kerala',
+        time: 'January 12, 2027 • Inaugural & Special Address',
+        title: 'National Mathematical Day Celebrations — Kerala School of Mathematics',
+        bio: 'Dr. Varun Santosh graces the National Mathematical Day Celebrations and the Dr. P. P. Divakaran Memorial Lecture at the Kerala School of Mathematics as Chief Guest.'
+      },
+      sundareswaran: {
+        role: 'Dr. P. P. Divakaran Memorial Lecture Speaker',
+        name: 'Prof. N. K. Sundareswaran',
+        affiliation: 'University of Calicut',
+        time: '03:30 PM – 04:30 PM • Memorial Lecture',
+        title: 'The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity',
+        bio: 'Prof. N. K. Sundareswaran (Department of Sanskrit, University of Calicut) delivers the Dr. P. P. Divakaran Memorial Lecture examining the analytical rigor and pedagogical clarity of Bhāskara I’s Āryabhaṭīyabhāṣya.'
+      },
+      sankaranarayanan: {
+        role: 'Morning Session Speaker',
+        name: 'Prof. A Sankaranarayanan',
+        affiliation: 'Kerala School of Mathematics (KSoM)',
+        time: '10:00 AM – 11:00 AM • Morning Session',
+        title: 'Irrationality of π and e',
+        bio: 'Prof. A Sankaranarayanan (KSoM) presents classical and analytic proofs establishing the irrationality of the fundamental mathematical constants π and e.'
+      },
+      parameswaran: {
+        role: 'Morning Session Speaker',
+        name: 'Prof. A J Parameswaran',
+        affiliation: 'Kerala School of Mathematics (KSoM)',
+        time: '11:30 AM – 12:30 PM • Morning Session',
+        title: 'On the history of Kerala School of Mathematics from 14th century to 19th',
+        bio: 'Prof. A J Parameswaran (KSoM) traces the mathematical discoveries, infinite series expansions, and scholarly lineage of the Kerala School of Mathematics spanning the 14th through 19th centuries.'
+      }
+    };
+
+    const SEARCH_INDEX = [
+      {
+        title: 'The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity',
+        subtitle: 'Prof. N. K. Sundareswaran (University of Calicut) • 3:30 PM – 4:30 PM',
+        target: '#memorial-spotlight'
+      },
+      {
+        title: 'Irrationality of π and e',
+        subtitle: 'Prof. A Sankaranarayanan (KSoM) • 10:00 AM – 11:00 AM',
+        target: '#schedule'
+      },
+      {
+        title: 'On the history of Kerala School of Mathematics from 14th century to 19th',
+        subtitle: 'Prof. A J Parameswaran (KSoM) • 11:30 AM – 12:30 PM',
+        target: '#schedule'
+      },
+      {
+        title: 'Chief Guest: Dr. Varun Santosh',
+        subtitle: 'Planning Board Member, Govt. of Kerala',
+        target: '#about'
+      },
+      {
+        title: 'In Memoriam: Dr. P. P. Divakaran',
+        subtitle: 'Memorial Lecture Tribute • January 12, 2027',
+        target: '#about'
+      },
+      {
+        title: 'Registration & Venue (www.ksom.res.in)',
+        subtitle: 'Kerala School of Mathematics, Kunnamangalam, Kozhikode',
+        target: '#registration'
+      }
+    ];
+
+    // Sticky Navbar Elevation & Active Section Scrollspy
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('topNavbar');
+      if (window.scrollY > 8) {
+        navbar.classList.add('shadow-gs-nav');
+      } else {
+        navbar.classList.remove('shadow-gs-nav');
+      }
+
+      const sections = ['home', 'about', 'schedule', 'speakers', 'registration', 'venue'];
+      let currentId = 'home';
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= 120) {
+            currentId = id;
+          }
+        }
+      });
+
+      document.querySelectorAll('.gs-nav-link').forEach(link => {
+        if (link.dataset.section === currentId) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    });
+
+    // Google Sites Search Toggle & Filtering
+    function toggleSiteSearch() {
+      const wrap = document.getElementById('searchInputWrap');
+      const input = document.getElementById('siteSearchInput');
+      if (wrap.classList.contains('hidden')) {
+        wrap.classList.remove('hidden');
+        wrap.classList.add('flex');
+        input.focus();
+      } else {
+        clearSiteSearch();
+      }
+    }
+
+    function clearSiteSearch() {
+      const wrap = document.getElementById('searchInputWrap');
+      const input = document.getElementById('siteSearchInput');
+      const resultsBar = document.getElementById('searchResultsBar');
+      input.value = '';
+      wrap.classList.add('hidden');
+      wrap.classList.remove('flex');
+      resultsBar.classList.add('hidden');
+    }
+
+    function handleSiteSearch(query) {
+      const q = query.trim().toLowerCase();
+      const resultsBar = document.getElementById('searchResultsBar');
+      const resultsList = document.getElementById('searchResultsList');
+      const countLabel = document.getElementById('searchResultsCount');
+
+      if (!q) {
+        resultsBar.classList.add('hidden');
+        return;
+      }
+
+      const matches = SEARCH_INDEX.filter(item =>
+        item.title.toLowerCase().includes(q) || item.subtitle.toLowerCase().includes(q)
+      );
+
+      countLabel.textContent = `Search Results (${matches.length})`;
+      resultsList.innerHTML = '';
+
+      if (matches.length === 0) {
+        resultsList.innerHTML = `<p class="text-sm text-gs-muted py-1">No matching talks or speakers found for "${query}".</p>`;
+      } else {
+        matches.forEach(match => {
+          const a = document.createElement('a');
+          a.href = match.target;
+          a.onclick = () => clearSiteSearch();
+          a.className = 'block p-2.5 rounded border border-gs-border bg-gs-gray hover:bg-gs-blue/5 hover:border-gs-blue transition-colors';
+          a.innerHTML = `
+            <p class="text-sm font-medium text-gs-navy">${match.title}</p>
+            <p class="text-xs text-gs-muted mt-0.5">${match.subtitle}</p>
+          `;
+          resultsList.appendChild(a);
+        });
+      }
+
+      resultsBar.classList.remove('hidden');
+    }
+
+    // Mobile Navigation Drawer
+    function toggleMobileDrawer() {
+      const drawer = document.getElementById('mobileDrawer');
+      drawer.classList.toggle('hidden');
+    }
+
+    // Memorial Lecture Context Accordion
+    function toggleLectureContext() {
+      const panel = document.getElementById('lectureContextPanel');
+      const chevron = document.getElementById('contextChevron');
+      panel.classList.toggle('hidden');
+      chevron.classList.toggle('rotate-180');
+    }
+
+    // Schedule Filter Tabs
+    function filterSchedule(category) {
+      const items = document.querySelectorAll('.schedule-item');
+      items.forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+
+      const buttons = {
+        all: document.getElementById('filterAll'),
+        morning: document.getElementById('filterMorning'),
+        memorial: document.getElementById('filterMemorial')
+      };
+
+      Object.keys(buttons).forEach(key => {
+        if (key === category) {
+          buttons[key].className = 'px-3 py-1.5 rounded text-xs sm:text-sm font-medium bg-gs-navy text-white shadow-sm transition-colors';
+        } else {
+          buttons[key].className = 'px-3 py-1.5 rounded text-xs sm:text-sm font-medium text-gs-text hover:bg-white transition-colors';
+        }
+      });
+    }
+
+    // Speaker / Chief Guest Detail Modal
+    function openPersonModal(personKey) {
+      const person = EVENT_PEOPLE[personKey];
+      const modal = document.getElementById('personModal');
+      if (!person || !modal) return;
+
+      document.getElementById('personModalRole').textContent = person.role;
+      document.getElementById('personModalName').textContent = person.name;
+      document.getElementById('personModalAffiliation').textContent = person.affiliation;
+      document.getElementById('personModalTime').textContent = person.time;
+      document.getElementById('personModalTitle').textContent = person.title;
+      document.getElementById('personModalBio').textContent = person.bio;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePersonModal() {
+      const modal = document.getElementById('personModal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    const personModalEl = document.getElementById('personModal');
+    if (personModalEl) {
+      personModalEl.addEventListener('click', function (e) {
+        if (e.target === this) closePersonModal();
+      });
+    }
+
+    // Quick Participant Pass Modal
+    function openRegisterModal() {
+      const modal = document.getElementById('registerModal');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeRegisterModal() {
+      const modal = document.getElementById('registerModal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    const registerModalEl = document.getElementById('registerModal');
+    if (registerModalEl) {
+      registerModalEl.addEventListener('click', function (e) {
+        if (e.target === this) closeRegisterModal();
+      });
+    }
+
+    // Close active modal on Escape key press
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closePersonModal();
+        closeRegisterModal();
+      }
+    });
+
+    function handleRegistrationSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('regName').value.trim();
+      const role = document.getElementById('regRole').value;
+      const institution = document.getElementById('regInstitution').value.trim();
+      if (!name || !institution) return;
+
+      const code = 'KSOM-' + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('passIdBadge').textContent = '#' + code;
+      document.getElementById('passName').textContent = name;
+      document.getElementById('passRole').textContent = role;
+      document.getElementById('passInstitution').textContent = institution;
+
+      document.getElementById('registrationForm').classList.add('hidden');
+      document.getElementById('registrationPassView').classList.remove('hidden');
+      showToast('Participant slip generated for ' + name);
+    }
+
+    function resetRegistrationForm() {
+      document.getElementById('registrationPassView').classList.add('hidden');
+      document.getElementById('registrationForm').classList.remove('hidden');
+    }
+
+    // Download .ics Calendar Invite
+    function downloadICS() {
+      try {
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Kerala School of Mathematics//NMD 2027//EN',
+          'CALSCALE:GREGORIAN',
+          'METHOD:PUBLISH',
+          'BEGIN:VEVENT',
+          'UID:ksom-divakaran-memorial-20270112@ksom.res.in',
+          'DTSTAMP:20261216T110000Z',
+          'DTSTART:20270112T043000Z',
+          'DTEND:20270112T110000Z',
+          'SUMMARY:Dr. P. P. Divakaran Memorial Lecture (National Mathematical Day Celebrations)',
+          'LOCATION:Kerala School of Mathematics, Kunnamangalam, Kozhikode, Kerala 673571',
+          'DESCRIPTION:Kerala School of Mathematics - National Mathematical Day Celebrations (January 12, 2027)\\n\\n' +
+            '10:00 AM - 11:00 AM: Irrationality of pi and e (Prof. A Sankaranarayanan, KSoM)\\n' +
+            '11:30 AM - 12:30 PM: On the history of Kerala School of Mathematics from 14th century to 19th (Prof. A J Parameswaran, KSoM)\\n' +
+            'Chief Guest: Dr. Varun Santosh (Planning Board Member, Govt. of Kerala)\\n' +
+            '03:30 PM - 04:30 PM: Dr. P. P. Divakaran Memorial Lecture - The Aryabhatiyabhasya: Approaches, rigours and clarity (Prof. N. K. Sundareswaran, University of Calicut)\\n\\n' +
+            'Registration: https://www.ksom.res.in',
+          'URL:https://www.ksom.res.in',
+          'STATUS:CONFIRMED',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.setAttribute('download', 'KSoM_Divakaran_Memorial_Lecture_Jan12_2027.ics');
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+
+        showToast('Schedule downloaded (KSoM_Divakaran_Memorial_Lecture_Jan12_2027.ics)');
+      } catch (err) {
+        showToast('Unable to download calendar file in this browser.');
+      }
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toastBanner');
+      document.getElementById('toastMessage').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+  </script>
+</body>
+</html>
