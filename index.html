@@ -630,10 +630,12 @@
         <!-- Left Column (4 Cols): Bordered Memorial Card for Dr. P. P. Divakaran -->
         <div class="md:col-span-4 bg-[#FFFFFF] border border-gs-border rounded-lg p-5 shadow-gs-card text-center">
           <!-- Uploaded Portrait Image of Dr. P. P. Divakaran -->
-          <div class="w-52 sm:w-60 aspect-[3/4] mx-auto overflow-hidden bg-white">
-            <img src="images/PPD.jpeg" alt="Dr. P. P. Divakaran"
-                 onerror="this.onerror=null;this.src='https://placehold.co/300x400/FFFFFF/162B4D?text=Dr.+P.+P.+Divakaran';"
-                 class="w-full h-full object-cover object-center" />
+          <div class="w-52 sm:w-60 aspect-[3/4] mx-auto p-2 rounded-lg bg-gradient-to-br from-[#E5C97B] via-gs-gold to-[#9A7414] shadow-md">
+            <div class="w-full h-full rounded-md overflow-hidden border-2 border-white bg-white">
+              <img src="images/pp-divakaran-jpg.webp" alt="Dr. P. P. Divakaran"
+                   onerror="this.onerror=null;this.src='https://placehold.co/300x400/FFFFFF/162B4D?text=Dr.+P.+P.+Divakaran';"
+                   class="w-full h-full object-cover object-center" />
+            </div>
           </div>
           <div class="w-52 sm:w-60 mx-auto text-left">
             <h3 class="font-heading font-bold text-base text-gs-navy mt-3">
@@ -735,7 +737,7 @@
               Chief Guest
             </span>
             <h3 class="font-heading font-bold text-xl sm:text-2xl text-gs-navy mt-2">
-              Dr. Varun Santosh
+              Sri. Varun Santosh
             </h3>
           </div>
           <p class="text-sm sm:text-base font-medium text-gs-muted sm:text-right">
@@ -884,17 +886,20 @@
       <!-- 4-Column Responsive Google Sites Card Grid -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         
-        <!-- Card 1: Dr. Varun Santosh (Chief Guest) -->
+        <!-- Card 1: Sri. Varun Santosh (Chief Guest) -->
         <button onclick="openPersonModal('varun')" class="text-left bg-gs-white border border-gs-border rounded-lg p-5 shadow-gs-card hover:shadow-gs-card-hover hover:border-gs-blue/60 transition-all flex flex-col justify-between group focus:outline-none">
           <div>
-            <div class="w-16 h-16 rounded-full bg-gs-navy text-white flex items-center justify-center font-heading font-bold text-lg mb-4 border-2 border-gs-gold shadow-sm">
-              VS
+            <div class="w-16 h-16 rounded-full overflow-hidden mb-4 border-2 border-gs-gold shadow-sm bg-gs-navy">
+              <img src="images/Varun_santosh.jpeg"
+                   alt="Sri. Varun Santosh"
+                   class="w-full h-full object-cover object-center"
+                   loading="lazy" />
             </div>
             <span class="inline-block px-2 py-0.5 rounded bg-gs-navy text-white text-[11px] font-bold uppercase tracking-wider mb-2">
               Chief Guest
             </span>
             <h3 class="font-heading font-bold text-lg text-gs-text group-hover:text-gs-blue transition-colors">
-              Dr. Varun Santosh
+              Sri. Varun Santosh
             </h3>
             <p class="text-sm text-gs-muted mt-1">
               Planning Board Member, Govt. of Kerala
@@ -1116,11 +1121,11 @@
     const EVENT_PEOPLE = {
       varun: {
         role: 'Chief Guest',
-        name: 'Dr. Varun Santosh',
+        name: 'Sri. Varun Santosh',
         affiliation: 'Planning Board Member, Govt. of Kerala',
         time: 'January 12, 2027 • Inaugural & Special Address',
         title: 'National Mathematics Day Celebrations — Kerala School of Mathematics',
-        bio: 'Dr. Varun Santosh graces the National Mathematics Day Celebrations and the Dr. P. P. Divakaran Memorial Lecture at the Kerala School of Mathematics as Chief Guest.'
+        bio: 'Sri. Varun Santosh graces the National Mathematics Day Celebrations and the Dr. P. P. Divakaran Memorial Lecture at the Kerala School of Mathematics as Chief Guest.'
       },
       sundareswaran: {
         role: 'Dr. P. P. Divakaran Memorial Lecture Speaker',
@@ -1165,7 +1170,7 @@
         target: '#schedule'
       },
       {
-        title: 'Chief Guest: Dr. Varun Santosh',
+        title: 'Chief Guest: Sri. Varun Santosh',
         subtitle: 'Planning Board Member, Govt. of Kerala',
         target: '#about'
       },
