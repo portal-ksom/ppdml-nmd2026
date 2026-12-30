@@ -664,7 +664,7 @@
 
           <div id="memorial-spotlight" class="mt-7 scroll-mt-20">
             <div class="mb-4">
-              <span class="text-xs font-bold uppercase tracking-widest text-gs-gold">Featured Afternoon Keynote</span>
+              <span class="text-xs font-bold uppercase tracking-widest text-gs-gold">Featured Inaugural Lecture</span>
               <h2 class="font-heading font-bold text-xl sm:text-2xl text-gs-navy mt-1">
                 Dr. P. P. Divakaran Memorial Lecture
               </h2>
@@ -676,7 +676,7 @@
                   <span class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-3 py-1 rounded-full bg-gs-plum text-white text-xs font-bold tracking-wide uppercase">
                     <span>DR. P. P. DIVAKARAN MEMORIAL LECTURE</span>
                     <span>•</span>
-                    <span>3:30 PM – 4:30 PM</span>
+                    <span>11:00 AM – 12:00 PM</span>
                   </span>
 
                   <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-navy mt-3 leading-snug">
@@ -748,7 +748,7 @@
             </h3>
           </div>
           <p class="text-sm sm:text-base font-medium text-gs-muted sm:text-right">
-            Planning Board Member, Govt. of Kerala
+            Member, Kerala State Planning Board
           </p>
         </div>
       </div>
@@ -771,12 +771,19 @@
 
         <!-- Interactive Schedule Filters -->
         <div class="no-print flex flex-wrap items-center gap-2">
+          <a href="NMD2026-Schedule.pdf" download="NMD2026-Schedule.pdf"
+             class="inline-flex items-center gap-2 rounded-md border border-gs-gold/70 bg-gs-goldLight px-4 py-2 text-sm font-medium text-gs-navy hover:bg-[#F3E8C9] transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v12m0 0l-4-4m4 4l4-4M5 17v3h14v-3" />
+            </svg>
+            Download Revised Schedule (PDF)
+          </a>
           <div class="inline-flex rounded-md border border-gs-border bg-gs-gray p-1" role="group" aria-label="Filter Schedule">
             <button onclick="filterSchedule('all')" id="filterAll" class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium bg-gs-navy text-white shadow-sm transition-colors">
               All Sessions
             </button>
-            <button onclick="filterSchedule('morning')" id="filterMorning" class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium text-gs-text hover:bg-white transition-colors">
-              Morning Session
+            <button onclick="filterSchedule('lectures')" id="filterLectures" class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium text-gs-text hover:bg-white transition-colors">
+              National Mathematics Day Lectures
             </button>
             <button onclick="filterSchedule('memorial')" id="filterMemorial" class="px-3 py-1.5 rounded text-xs sm:text-sm font-medium text-gs-text hover:bg-white transition-colors">
               Memorial Lecture
@@ -786,89 +793,150 @@
         </div>
       </div>
 
-      <!-- Structured Google Sites Schedule Cards (Chronological Order) -->
+      <!-- Revised programme schedule in chronological order -->
       <div id="scheduleList" class="space-y-4">
-        
-        <!-- Session 1: 10:00 AM - 11:00 AM -->
-        <article data-category="morning" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+
+        <article data-category="programme" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
           <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
-            <!-- Time & Session Badge -->
             <div class="md:w-52 shrink-0">
               <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">
-                Morning Session
+                Registration
               </span>
               <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">
-                10:00 AM – 11:00 AM
+                09:30 AM – 09:55 AM
               </p>
             </div>
-
-            <!-- Divider -->
             <div class="hidden md:block w-px h-14 bg-gs-border"></div>
-
-            <!-- Talk Title & Speaker -->
             <div class="flex-1">
-              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">
-                On the numbers π and e
-              </h3>
-              <p class="font-sans font-medium text-sm sm:text-base text-gs-navy mt-1">
-                Prof. A Sankaranarayanan <span class="text-gs-muted font-normal">— KSoM</span>
-              </p>
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">Registration</h3>
             </div>
           </div>
         </article>
 
-        <!-- Session 2: 11:30 AM - 12:30 PM -->
-        <article data-category="morning" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+        <article data-category="programme" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
           <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
-            <!-- Time & Session Badge -->
             <div class="md:w-52 shrink-0">
               <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">
-                Morning Session
+                Inaugural Session
               </span>
               <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">
-                11:30 AM – 12:30 PM
+                10:00 AM – 10:30 AM
               </p>
             </div>
-
-            <!-- Divider -->
             <div class="hidden md:block w-px h-14 bg-gs-border"></div>
-
-            <!-- Talk Title & Speaker -->
             <div class="flex-1">
-              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">
-                On the history of Kerala School of Mathematics from 14<sup>th</sup> century to 19<sup>th</sup>
-              </h3>
-              <p class="font-sans font-medium text-sm sm:text-base text-gs-navy mt-1">
-                Prof. A J Parameswaran <span class="text-gs-muted font-normal">— KSoM</span>
-              </p>
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">Welcome &amp; Inaugural Addresses</h3>
+              <ul class="mt-2 space-y-1 text-sm sm:text-base text-gs-muted">
+                <li>Welcome Address by the Director</li>
+                <li>Remembering Prof. P. P. Divakaran — Prof. A. J. Parameswaran</li>
+                <li>Inaugural Address by Chief Guest Shri Varun Santosh, Member, Kerala State Planning Board</li>
+              </ul>
             </div>
           </div>
         </article>
 
-        <!-- Session 3: 03:30 PM - 04:30 PM (Memorial Lecture) -->
+        <article data-category="programme" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">High Tea / Tea Break</span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">10:30 AM – 10:55 AM</p>
+            </div>
+            <div class="hidden md:block w-px h-14 bg-gs-border"></div>
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">High Tea / Tea Break</h3>
+            </div>
+          </div>
+        </article>
+
         <article data-category="memorial" class="schedule-item bg-gs-goldLight/45 border border-gs-gold/60 border-l-4 border-l-gs-plum rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
           <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
-            <!-- Time & Session Badge -->
             <div class="md:w-52 shrink-0">
               <span class="inline-block px-2.5 py-0.5 rounded bg-gs-plum text-white text-xs font-bold uppercase tracking-wide mb-1.5">
-                Dr. P. P. Divakaran Memorial Lecture
+                Inaugural Memorial Lecture
               </span>
               <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">
-                03:30 PM – 04:30 PM
+                11:00 AM – 12:00 PM
               </p>
             </div>
-
-            <!-- Divider -->
             <div class="hidden md:block w-px h-14 bg-gs-gold/40"></div>
-
-            <!-- Talk Title & Speaker -->
             <div class="flex-1">
+              <p class="font-sans font-semibold text-sm uppercase tracking-wide text-gs-plum">Dr. P. P. Divakaran Memorial Lecture</p>
               <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-navy">
                 The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity
               </h3>
               <p class="font-sans font-medium text-sm sm:text-base text-gs-text mt-1">
                 Prof. N. K. Sundareswaran <span class="text-gs-muted font-normal">— University of Calicut</span>
               </p>
+            </div>
+          </div>
+        </article>
+
+        <article data-category="lectures" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">Lecture II</span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">12:00 PM – 01:00 PM</p>
+            </div>
+            <div class="hidden md:block w-px h-14 bg-gs-border"></div>
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">On the numbers π and e</h3>
+              <p class="font-sans font-medium text-sm sm:text-base text-gs-navy mt-1">Prof. A Sankaranarayanan <span class="text-gs-muted font-normal">— KSoM</span></p>
+              <p class="text-sm text-gs-muted mt-1">National Mathematics Day Lecture</p>
+            </div>
+          </div>
+        </article>
+
+        <article data-category="programme" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">Lunch Break</span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">01:00 PM – 01:55 PM</p>
+            </div>
+            <div class="hidden md:block w-px h-14 bg-gs-border"></div>
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">Lunch Break</h3>
+            </div>
+          </div>
+        </article>
+
+        <article data-category="programme" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">Interactive Session</span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">02:00 PM – 03:30 PM</p>
+            </div>
+            <div class="hidden md:block w-px h-14 bg-gs-border"></div>
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">Interactive Session with Academic Staff &amp; Faculty</h3>
+              <p class="font-sans font-medium text-sm sm:text-base text-gs-navy mt-1">Led by Shri Varun Santosh, Member, Kerala State Planning Board</p>
+            </div>
+          </div>
+        </article>
+
+        <article data-category="programme" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">Tea Break</span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">03:30 PM – 03:55 PM</p>
+            </div>
+            <div class="hidden md:block w-px h-14 bg-gs-border"></div>
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">Tea Break</h3>
+            </div>
+          </div>
+        </article>
+
+        <article data-category="lectures" class="schedule-item bg-gs-white border border-gs-border rounded-lg p-5 sm:p-6 shadow-gs-card hover:shadow-gs-card-hover transition-shadow">
+          <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+            <div class="md:w-52 shrink-0">
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-xs font-bold uppercase tracking-wide mb-1.5">Invited Lecture III</span>
+              <p class="font-sans font-bold text-base sm:text-lg text-gs-navy">04:00 PM – 05:00 PM</p>
+            </div>
+            <div class="hidden md:block w-px h-14 bg-gs-border"></div>
+            <div class="flex-1">
+              <h3 class="font-serif italic font-bold text-xl sm:text-2xl text-gs-text">On the history of Kerala School of Mathematics from 14<sup>th</sup> century to 19<sup>th</sup></h3>
+              <p class="font-sans font-medium text-sm sm:text-base text-gs-navy mt-1">Prof. A J Parameswaran <span class="text-gs-muted font-normal">— KSoM</span></p>
+              <p class="text-sm text-gs-muted mt-2">Vote of Thanks by the Programme Coordinator &amp; Conclusion</p>
             </div>
           </div>
         </article>
@@ -909,7 +977,7 @@
               Sri. Varun Santosh
             </h3>
             <p class="text-sm text-gs-muted mt-1">
-              Planning Board Member, Govt. of Kerala
+              Member, Kerala State Planning Board
             </p>
           </div>
           <div class="mt-4 pt-3 border-t border-gs-border flex items-center justify-between text-xs font-medium text-gs-blue">
@@ -938,12 +1006,12 @@
             </p>
           </div>
           <div class="mt-4 pt-3 border-t border-gs-border flex items-center justify-between text-xs font-medium text-gs-blue">
-            <span>3:30 PM – 4:30 PM</span>
+            <span>11:00 AM – 12:00 PM</span>
             <span>&rarr;</span>
           </div>
         </button>
 
-        <!-- Card 3: Prof. A Sankaranarayanan (Morning Session Speaker) -->
+        <!-- Card 3: Prof. A Sankaranarayanan (Lecture II) -->
         <button onclick="openPersonModal('sankaranarayanan')" class="text-left bg-gs-white border border-gs-border rounded-lg p-5 shadow-gs-card hover:shadow-gs-card-hover hover:border-gs-blue/60 transition-all flex flex-col justify-between group focus:outline-none">
           <div>
             <div class="w-16 h-16 rounded-full overflow-hidden mb-4 border-2 border-gs-border shadow-sm bg-gs-indigo">
@@ -953,7 +1021,7 @@
                    loading="lazy" />
             </div>
             <span class="inline-block px-2 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-[11px] font-bold uppercase tracking-wider mb-2">
-              Morning Session Speaker
+              National Mathematics Day Lecture II
             </span>
             <h3 class="font-heading font-bold text-lg text-gs-text group-hover:text-gs-blue transition-colors">
               Prof. A Sankaranarayanan
@@ -963,12 +1031,12 @@
             </p>
           </div>
           <div class="mt-4 pt-3 border-t border-gs-border flex items-center justify-between text-xs font-medium text-gs-blue">
-            <span>10:00 AM – 11:00 AM</span>
+            <span>12:00 PM – 01:00 PM</span>
             <span>&rarr;</span>
           </div>
         </button>
 
-        <!-- Card 4: Prof. A J Parameswaran (Morning Session Speaker) -->
+        <!-- Card 4: Prof. A J Parameswaran (Invited Lecture III) -->
         <button onclick="openPersonModal('parameswaran')" class="text-left bg-gs-white border border-gs-border rounded-lg p-5 shadow-gs-card hover:shadow-gs-card-hover hover:border-gs-blue/60 transition-all flex flex-col justify-between group focus:outline-none">
           <div>
             <div class="w-16 h-16 rounded-full overflow-hidden mb-4 border-2 border-gs-border shadow-sm bg-gs-indigo">
@@ -978,7 +1046,7 @@
                    loading="lazy" />
             </div>
             <span class="inline-block px-2 py-0.5 rounded bg-gs-blue/10 text-gs-blue text-[11px] font-bold uppercase tracking-wider mb-2">
-              Morning Session Speaker
+              Invited Lecture III
             </span>
             <h3 class="font-heading font-bold text-lg text-gs-text group-hover:text-gs-blue transition-colors">
               Prof. A J Parameswaran
@@ -988,7 +1056,7 @@
             </p>
           </div>
           <div class="mt-4 pt-3 border-t border-gs-border flex items-center justify-between text-xs font-medium text-gs-blue">
-            <span>11:30 AM – 12:30 PM</span>
+            <span>04:00 PM – 05:00 PM</span>
             <span>&rarr;</span>
           </div>
         </button>
@@ -1129,8 +1197,8 @@
       varun: {
         role: 'Chief Guest',
         name: 'Sri. Varun Santosh',
-        affiliation: 'Planning Board Member, Govt. of Kerala',
-        time: 'January 12, 2027 • Inaugural & Special Address',
+        affiliation: 'Member, Kerala State Planning Board',
+        time: '10:00 AM – 10:30 AM • Inaugural Address; 02:00 PM – 03:30 PM • Interactive Session',
         title: 'National Mathematics Day Celebrations — Kerala School of Mathematics',
         bio: 'Sri. Varun Santosh graces the National Mathematics Day Celebrations and the Dr. P. P. Divakaran Memorial Lecture at the Kerala School of Mathematics as Chief Guest.'
       },
@@ -1138,23 +1206,23 @@
         role: 'Dr. P. P. Divakaran Memorial Lecture Speaker',
         name: 'Prof. N. K. Sundareswaran',
         affiliation: 'University of Calicut',
-        time: '03:30 PM – 04:30 PM • Memorial Lecture',
+        time: '11:00 AM – 12:00 PM • Memorial Lecture',
         title: 'The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity',
         bio: 'Prof. N. K. Sundareswaran (Department of Sanskrit, University of Calicut) delivers the Dr. P. P. Divakaran Memorial Lecture examining the analytical rigor and pedagogical clarity of Bhāskara I’s Āryabhaṭīyabhāṣya.'
       },
       sankaranarayanan: {
-        role: 'Morning Session Speaker',
+        role: 'National Mathematics Day Lecture II Speaker',
         name: 'Prof. A Sankaranarayanan',
         affiliation: 'Kerala School of Mathematics (KSoM)',
-        time: '10:00 AM – 11:00 AM • Morning Session',
+        time: '12:00 PM – 01:00 PM • Lecture II',
         title: 'On the numbers π and e',
         bio: 'We discuss about the irrationality of these numbers π and e.'
       },
       parameswaran: {
-        role: 'Morning Session Speaker',
+        role: 'Invited Lecture III Speaker',
         name: 'Prof. A J Parameswaran',
         affiliation: 'Kerala School of Mathematics (KSoM)',
-        time: '11:30 AM – 12:30 PM • Morning Session',
+        time: '04:00 PM – 05:00 PM • Lecture III',
         title: 'On the history of Kerala School of Mathematics from 14th century to 19th',
         bio: 'Prof. A J Parameswaran (KSoM) traces the mathematical discoveries, infinite series expansions, and scholarly lineage of the Kerala School of Mathematics spanning the 14th through 19th centuries.'
       }
@@ -1163,22 +1231,22 @@
     const SEARCH_INDEX = [
       {
         title: 'The Āryabhaṭīyabhāṣya: Approaches, rigours and clarity',
-        subtitle: 'Prof. N. K. Sundareswaran (University of Calicut) • 3:30 PM – 4:30 PM',
+        subtitle: 'Prof. N. K. Sundareswaran (University of Calicut) • 11:00 AM – 12:00 PM',
         target: '#memorial-spotlight'
       },
       {
         title: 'On the numbers π and e',
-        subtitle: 'Prof. A Sankaranarayanan (KSoM) • 10:00 AM – 11:00 AM',
+        subtitle: 'Prof. A Sankaranarayanan (KSoM) • 12:00 PM – 01:00 PM',
         target: '#schedule'
       },
       {
         title: 'On the history of Kerala School of Mathematics from 14th century to 19th',
-        subtitle: 'Prof. A J Parameswaran (KSoM) • 11:30 AM – 12:30 PM',
+        subtitle: 'Prof. A J Parameswaran (KSoM) • 04:00 PM – 05:00 PM',
         target: '#schedule'
       },
       {
         title: 'Chief Guest: Sri. Varun Santosh',
-        subtitle: 'Planning Board Member, Govt. of Kerala',
+        subtitle: 'Member, Kerala State Planning Board',
         target: '#about'
       },
       {
@@ -1250,7 +1318,7 @@
 
       const buttons = {
         all: document.getElementById('filterAll'),
-        morning: document.getElementById('filterMorning'),
+        lectures: document.getElementById('filterLectures'),
         memorial: document.getElementById('filterMemorial')
       };
 
